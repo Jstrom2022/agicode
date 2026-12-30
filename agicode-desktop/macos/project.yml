@@ -1,0 +1,73 @@
+name: AgiCode
+options:
+  bundleIdPrefix: ai.agicode
+  deploymentTarget:
+    macOS: "13.0"
+  xcodeVersion: "16.0"
+  createIntermediateGroups: true
+  defaultConfig: Debug
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MACOSX_DEPLOYMENT_TARGET: "13.0"
+    COMBINE_HIDPI_IMAGES: YES
+    ENABLE_HARDENED_RUNTIME: NO
+    ENABLE_APP_SANDBOX: NO
+    CODE_SIGN_STYLE: Automatic
+    CODE_SIGN_IDENTITY: "-"
+    DEVELOPMENT_TEAM: ""
+    PRODUCT_NAME: AgiCode
+
+targets:
+  AgiCode:
+    type: application
+    platform: macOS
+    deploymentTarget: "13.0"
+    sources:
+      - path: AgiCode
+        excludes:
+          - "Info.plist"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: ai.agicode.desktop
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1000000"
+        INFOPLIST_FILE: AgiCode/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ENABLE_APP_SANDBOX: NO
+        CODE_SIGN_ENTITLEMENTS: ""
+        LD_RUNPATH_SEARCH_PATHS:
+          - "$(inherited)"
+          - "@executable_path/../Frameworks"
+      configs:
+        Debug:
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: DEBUG
+          SWIFT_OPTIMIZATION_LEVEL: "-Onone"
+          GCC_OPTIMIZATION_LEVEL: "0"
+        Release:
+          SWIFT_OPTIMIZATION_LEVEL: "-O"
+          SWIFT_COMPILATION_MODE: wholemodule
+    dependencies:
+      - sdk: AppKit.framework
+      - sdk: WebKit.framework
+      - sdk: Network.framework
+      - sdk: UniformTypeIdentifiers.framework
+      - sdk: UserNotifications.framework
+    postBuildScripts:
+      - name: Sync AgiCode Web & Server Resources
+        script: |
+          bash "${PROJECT_DIR}/Scripts/sync-resources.sh"
+        basedOnDependencyAnalysis: false
+
+schemes:
+  AgiCode:
+    build:
+      targets:
+        AgiCode: all
+    run:
+      config: Debug
+    profile:
+      config: Release
+    archive:
+      config: Release

@@ -1,0 +1,14 @@
+{
+  "name": "@agicode/desktop",
+  "version": "1.0.0",
+  "productName": "AgiCode",
+  "private": true,
+  "type": "module",
+  "description": "AgiCode",
+  "author": "AGICODE, INC.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/agicode-ai/agicode.git"
+  },
+  "main": "dist/main.cjs"
+}

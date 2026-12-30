@@ -1,0 +1,147 @@
+{
+  "purpose": "Reduce idle CPU, event loop utilization, memory footprint, external forks, and background GPU compositing in agicode-desktop.",
+  "integrity": {
+    "verified_files": 653,
+    "updated": {
+      "assets/main-CszwLKPI.css": {
+        "size": 1328724,
+        "sha256": "8ed9a8eb424514dc41a077518f79a56a99c8a028443f78093ccf078d8865b7da"
+      },
+      "assets/nav-history-keys-BscUUl4p.js": {
+        "size": 3468871,
+        "sha256": "7097f7fb59fd7c3acef207bbdb7f1bfa52a1afd95afef692c89dceaa391543f7"
+      }
+    }
+  },
+  "files": {
+    "resources/server.cjs": {
+      "sha256_before": "e9b5df52931d7ca94090666c531b3929cb6982b21ab24d2adc25132c993b1ee8",
+      "sha256_after": "e9b5df52931d7ca94090666c531b3929cb6982b21ab24d2adc25132c993b1ee8",
+      "bytes_after": 2181
+    },
+    "resources/server-main.cjs": {
+      "sha256_before": "76a946cee73bebe672fd0e34e46d2e33fda73eea74bde7c879046bdb04fbea33",
+      "sha256_after": "76a946cee73bebe672fd0e34e46d2e33fda73eea74bde7c879046bdb04fbea33",
+      "bytes_after": 20471462
+    },
+    "app/dist/renderer/assets/main-CszwLKPI.css": {
+      "sha256_before": "8ed9a8eb424514dc41a077518f79a56a99c8a028443f78093ccf078d8865b7da",
+      "sha256_after": "8ed9a8eb424514dc41a077518f79a56a99c8a028443f78093ccf078d8865b7da",
+      "bytes_after": 1328724
+    },
+    "app/dist/renderer/assets/nav-history-keys-BscUUl4p.js": {
+      "sha256_before": "7097f7fb59fd7c3acef207bbdb7f1bfa52a1afd95afef692c89dceaa391543f7",
+      "sha256_after": "7097f7fb59fd7c3acef207bbdb7f1bfa52a1afd95afef692c89dceaa391543f7",
+      "bytes_after": 3468871
+    }
+  },
+  "patches": [
+    {
+      "file": "resources/server.cjs",
+      "id": "default-low-overhead-env",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "opt-in-v8-stall-profiler",
+      "description": "Require AGICODE_STALL_STACKS=1 to run always-on V8 Inspector 20ms CPU profiler.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "opt-in-stall-watch-worker",
+      "description": "Require AGICODE_STALL_WATCH=1 to spawn dedicated stall-watch worker thread.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "opt-in-resource-audit-sampler",
+      "description": "Disable per-minute ps/top/ioreg/netstat resource-audit loop unless AGICODE_RESOURCE_AUDIT=1 or setting enabled=true.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "relax-watch-ports-interval",
+      "description": "Relax Fzn live port scan cadence from 3s/2s to 10s/8s to reduce netstat/lsof forks.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "relax-computer-use-preview-ticker",
+      "description": "Relax ComputerUsePreview default ticker from 250ms to 1000ms.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "relax-network-interface-poll",
+      "description": "Align macOS network interface poll interval (OBc) from 2.5s to 10s.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "relax-windowless-browser-reaper",
+      "description": "Relax windowless managed browser reaper tick (qNl) from 2s to 10s.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "relax-orphan-agent-reaper",
+      "description": "Relax orphan agent registry check (fpd) from 2s to 10s.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "relax-issue-sync-tick",
+      "description": "Relax issue-sync idle tick interval (Ech) from 2s to 10s.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "relax-parent-pid-backstop",
+      "description": "Relax parent-pid fallback poll from 2s to 5s (stdin EOF remains immediate).",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "opt-in-experiments-polling",
+      "description": "Disable cloud experiments polling by default unless AGICODE_EXPERIMENTS=1.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "opt-in-connectors-cloud-catalog",
+      "description": "Keep local connector catalog cache, skip failing cloud refresh unless AGICODE_CLOUD_CATALOG=1.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "opt-in-plugins-cloud-catalog",
+      "description": "Keep local plugin catalog cache, skip failing cloud refresh unless AGICODE_CLOUD_CATALOG=1.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "opt-in-analytics-telemetry",
+      "description": "Disable outbound Mira product analytics telemetry (relay.mirasim.ai/events) unless AGICODE_ANALYTICS=1/on/true.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "opt-in-analytics-feedback-share",
+      "description": "Keep turn feedback sharing disabled unless AGICODE_ANALYTICS=1/on.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/renderer/assets/main-CszwLKPI.css",
+      "id": "pause-gpu-compositing-when-hidden",
+      "description": "Pause CSS animations, transitions, and backdrop-filter when native window is hidden or minimized.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/renderer/assets/nav-history-keys-BscUUl4p.js",
+      "id": "shorten-unfocused-animation-pause-grace",
+      "description": "Shorten unfocused infinite-animation pause grace period (dqe) from 20s to 5s.",
+      "status": "already-applied"
+    }
+  ]
+}

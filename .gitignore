@@ -1,0 +1,28 @@
+# Exclude non-agicode directories in this workspace
+/Mira-decompiled/
+/mira-reverse/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+
+# Dependencies, toolchains & build artifacts
+node_modules/
+.derivedData/
+/agicode-desktop/dist/
+/agicode-desktop/artifacts/
+/agicode-desktop/toolchain/
+/agicode-desktop/macos/Vendor/
+/agicode-mobile/toolchain/
+/agicode-mobile/artifacts/
+/agicode-mobile/app/android/.gradle/
+/agicode-mobile/app/android/.kotlin/
+/agicode-mobile/app/android/build/
+/agicode-mobile/app/android/app/build/
+/agicode-mobile/app/android/local.properties
+/agicode-relay/.env

@@ -1,0 +1,1120 @@
+{
+  "serverEntry": "/Users/jin/Downloads/githome/V1.1/Mira/agicode-desktop/resources/server.cjs",
+  "freshHome": {
+    "serverStarted": true,
+    "probe": {
+      "connected": true,
+      "frames": [
+        {
+          "type": "init",
+          "keys": [
+            "type",
+            "mode",
+            "workspace",
+            "agents",
+            "defaultAgent",
+            "sessionKey",
+            "promptWorktree",
+            "promptWorktreeBranch",
+            "prewarm",
+            "switchRoute",
+            "sessionPay",
+            "promptReceipt",
+            "operations",
+            "connectorProbe",
+            "docNotes",
+            "pageNotes",
+            "webPageNotes",
+            "htmlFileNotes",
+            "imageNotes",
+            "mediaNotes"
+          ],
+          "bytes": 3120
+        },
+        {
+          "type": "evalActors",
+          "keys": [
+            "type",
+            "actors"
+          ],
+          "bytes": 32
+        },
+        {
+          "type": "displayPrefs",
+          "keys": [
+            "type",
+            "showThinking",
+            "thinkingByAgent"
+          ],
+          "bytes": 220
+        },
+        {
+          "type": "appearance",
+          "keys": [
+            "type",
+            "device",
+            "record",
+            "at",
+            "devices"
+          ],
+          "bytes": 73
+        },
+        {
+          "type": "contributions",
+          "keys": [
+            "type",
+            "rev",
+            "rows",
+            "recommend"
+          ],
+          "bytes": 2584
+        },
+        {
+          "type": "relay",
+          "keys": [
+            "type",
+            "relay"
+          ],
+          "bytes": 592
+        },
+        {
+          "type": "relay",
+          "keys": [
+            "type",
+            "relay"
+          ],
+          "bytes": 605
+        },
+        {
+          "type": "relayLoginStatus",
+          "keys": [
+            "type",
+            "phase"
+          ],
+          "bytes": 42
+        },
+        {
+          "type": "relay",
+          "keys": [
+            "type",
+            "relay"
+          ],
+          "bytes": 605
+        },
+        {
+          "type": "relay",
+          "keys": [
+            "type",
+            "relay"
+          ],
+          "bytes": 605
+        },
+        {
+          "type": "devices",
+          "keys": [
+            "type",
+            "ok",
+            "devices",
+            "enrollment"
+          ],
+          "bytes": 287
+        },
+        {
+          "type": "relay",
+          "keys": [
+            "type",
+            "relay"
+          ],
+          "bytes": 605
+        },
+        {
+          "type": "agicodechannelPair",
+          "keys": [
+            "type",
+            "ok",
+            "pair"
+          ],
+          "bytes": 1671
+        },
+        {
+          "type": "agentRoutes",
+          "keys": [
+            "type",
+            "routes",
+            "pinned",
+            "keys",
+            "keyFirst"
+          ],
+          "bytes": 72
+        },
+        {
+          "type": "workspaces",
+          "keys": [
+            "type",
+            "workspaces"
+          ],
+          "bytes": 37
+        },
+        {
+          "type": "sessions",
+          "keys": [
+            "type",
+            "sessions",
+            "hasMore"
+          ],
+          "bytes": 49
+        },
+        {
+          "type": "state",
+          "keys": [
+            "type",
+            "state"
+          ],
+          "bytes": 2018
+        },
+        {
+          "type": "mcp",
+          "keys": [
+            "type",
+            "servers",
+            "catalog"
+          ],
+          "bytes": 3190
+        },
+        {
+          "type": "skills",
+          "keys": [
+            "type",
+            "skills",
+            "stores"
+          ],
+          "bytes": 15889
+        },
+        {
+          "type": "imConfig",
+          "keys": [
+            "type",
+            "config",
+            "channels"
+          ],
+          "bytes": 515
+        },
+        {
+          "type": "relay",
+          "keys": [
+            "type",
+            "relay"
+          ],
+          "bytes": 605
+        },
+        {
+          "type": "clis",
+          "keys": [
+            "type",
+            "clis",
+            "autoUpdate",
+            "agentList"
+          ],
+          "bytes": 3273
+        },
+        {
+          "type": "clis",
+          "keys": [
+            "type",
+            "clis",
+            "autoUpdate",
+            "agentList"
+          ],
+          "bytes": 3275
+        },
+        {
+          "type": "clis",
+          "keys": [
+            "type",
+            "clis",
+            "autoUpdate",
+            "agentList"
+          ],
+          "bytes": 3277
+        },
+        {
+          "type": "clis",
+          "keys": [
+            "type",
+            "clis",
+            "autoUpdate",
+            "agentList"
+          ],
+          "bytes": 3279
+        },
+        {
+          "type": "clis",
+          "keys": [
+            "type",
+            "clis",
+            "autoUpdate",
+            "agentList"
+          ],
+          "bytes": 3281
+        },
+        {
+          "type": "clis",
+          "keys": [
+            "type",
+            "clis",
+            "autoUpdate",
+            "agentList"
+          ],
+          "bytes": 3283
+        },
+        {
+          "type": "clis",
+          "keys": [
+            "type",
+            "clis",
+            "autoUpdate",
+            "agentList"
+          ],
+          "bytes": 3285
+        },
+        {
+          "type": "clis",
+          "keys": [
+            "type",
+            "clis",
+            "autoUpdate",
+            "agentList"
+          ],
+          "bytes": 3287
+        },
+        {
+          "type": "catalog",
+          "keys": [
+            "type",
+            "agent",
+            "models",
+            "effort",
+            "effortByModel",
+            "ownOnlyModels",
+            "defaultModel",
+            "defaultEffort"
+          ],
+          "bytes": 762
+        },
+        {
+          "type": "catalog",
+          "keys": [
+            "type",
+            "agent",
+            "models",
+            "effort",
+            "effortByModel",
+            "ownOnlyModels",
+            "unlistedDefault",
+            "defaultModel",
+            "defaultEffort",
+            "approvalMode",
+            "memories",
+            "thinkingDisplay",
+            "outputStyle",
+            "outputStyles",
+            "serviceTiers",
+            "serviceTiersByModel",
+            "serviceTier",
+            "contextWindow",
+            "autoCompactPercent"
+          ],
+          "bytes": 1981
+        },
+        {
+          "type": "usage",
+          "keys": [
+            "type",
+            "usage"
+          ],
+          "bytes": 1103
+        },
+        {
+          "type": "accounts",
+          "keys": [
+            "type",
+            "agent",
+            "accounts",
+            "defaultUsage",
+            "defaultSignedIn",
+            "defaultEmail",
+            "auto",
+            "defaultSessions",
+            "defaultLogout"
+          ],
+          "bytes": 167
+        },
+        {
+          "type": "accounts",
+          "keys": [
+            "type",
+            "agent",
+            "accounts",
+            "defaultUsage",
+            "defaultSignedIn",
+            "defaultEmail",
+            "auto",
+            "defaultSessions",
+            "defaultLogout",
+            "canResetQuota"
+          ],
+          "bytes": 187
+        },
+        {
+          "type": "accounts",
+          "keys": [
+            "type",
+            "agent",
+            "accounts",
+            "defaultUsage",
+            "defaultSignedIn",
+            "defaultEmail",
+            "defaultLogout"
+          ],
+          "bytes": 131
+        },
+        {
+          "type": "accounts",
+          "keys": [
+            "type",
+            "agent",
+            "accounts",
+            "defaultUsage",
+            "defaultSignedIn",
+            "defaultEmail",
+            "auto",
+            "defaultSessions"
+          ],
+          "bytes": 308
+        },
+        {
+          "type": "clis",
+          "keys": [
+            "type",
+            "clis",
+            "autoUpdate",
+            "agentList"
+          ],
+          "bytes": 3417
+        },
+        {
+          "type": "clis",
+          "keys": [
+            "type",
+            "clis",
+            "autoUpdate",
+            "agentList"
+          ],
+          "bytes": 3541
+        },
+        {
+          "type": "clis",
+          "keys": [
+            "type",
+            "clis",
+            "autoUpdate",
+            "agentList"
+          ],
+          "bytes": 3688
+        },
+        {
+          "type": "catalog",
+          "keys": [
+            "type",
+            "agent",
+            "models",
+            "effort",
+            "modelsLoading",
+            "defaultEffort",
+            "accessMode",
+            "approvalMode",
+            "askTool",
+            "planMode",
+            "thinkingDisplay",
+            "outputStyle",
+            "outputStyles",
+            "autoCompactPercent",
+            "autoCompactNative",
+            "autoCompactOwn",
+            "defaultSubAgent"
+          ],
+          "bytes": 581
+        },
+        {
+          "type": "catalog",
+          "keys": [
+            "type",
+            "agent",
+            "models",
+            "effort",
+            "effortByModel",
+            "ownOnlyModels",
+            "defaultModel",
+            "defaultEffort",
+            "accessMode",
+            "approvalMode",
+            "askTool",
+            "planMode",
+            "thinkingDisplay",
+            "outputStyle",
+            "outputStyles",
+            "autoCompactPercent",
+            "autoCompactNative",
+            "autoCompactOwn",
+            "defaultSubAgent"
+          ],
+          "bytes": 1290
+        },
+        {
+          "type": "sessions",
+          "keys": [
+            "type",
+            "sessions",
+            "hasMore"
+          ],
+          "bytes": 49
+        },
+        {
+          "type": "clis",
+          "keys": [
+            "type",
+            "clis",
+            "autoUpdate",
+            "agentList"
+          ],
+          "bytes": 3706
+        },
+        {
+          "type": "sessions",
+          "keys": [
+            "type",
+            "sessions",
+            "hasMore"
+          ],
+          "bytes": 49
+        },
+        {
+          "type": "cliTools",
+          "keys": [
+            "type",
+            "tools"
+          ],
+          "bytes": 12746
+        }
+      ],
+      "initStateKeys": null,
+      "relayMode": "local",
+      "relay": {
+        "keys": [
+          "available",
+          "host",
+          "agent",
+          "mode",
+          "enabled",
+          "configured",
+          "tokenTail",
+          "relayStatus",
+          "credentiallessAgents",
+          "blocked",
+          "relayWindow",
+          "relayResetAt",
+          "network",
+          "usage",
+          "paid",
+          "history",
+          "login",
+          "loginProviders",
+          "loginProbe",
+          "reauthRequired",
+          "invite",
+          "experiments"
+        ],
+        "available": false,
+        "mode": "local",
+        "enabled": false,
+        "configured": false,
+        "tokenTail": null,
+        "login": null,
+        "loginProbe": {
+          "state": "offline"
+        }
+      },
+      "pair": {
+        "type": "agicodechannelPair",
+        "ok": true,
+        "hasNodeId": true,
+        "lanDirect": null,
+        "hostsCount": 0
+      },
+      "enrollment": {
+        "type": "devices",
+        "ok": true,
+        "hasCode": true
+      },
+      "relayLoginBlocked": {
+        "phase": "idle",
+        "url": null
+      }
+    },
+    "probeExit": 0,
+    "stdoutTail": "[server 15:25:52] logs → /Users/jin/Downloads/githome/V1.1/Mira/agicode-desktop/smoke-nologin/home/logs/server.log (level debug)\n[server 15:25:53] [chat] off: not a cloud machine and 「设为协作空间」 is off — no chat here, nothing written\n[server 15:25:53] [agicodechannel] provisioned a new agicodechannel access token\n[server 15:25:53] [agicodechannel] provisioned a new agicodechannel E2E identity\n[server 15:25:53] [agicodechannel] [v2] remote desktop: off — the desktop is not shared from this computer yet\n[server 15:25:53] [agicodechannel] rendezvous enabled url=wss://mirachannel.mirasim.ai/mirachannel/rendezvous nodeId=b295eb099885915a\n[server 15:25:53] [agicodechannel] webrtc transport ready\n[server 15:25:53] agicode server v1.0.0: http://localhost:49391 (workdir /Users/jin/Downloads/githome/V1.1/Mira/agicode-desktop/smoke-nologin/work)\n[server 15:25:53] bound to 127.0.0.1 only (explicit --host / AGICODE_SERVER_HOST)\n[server 15:25:53] boot 869ms: shell-env 3ms · config 20ms · host.start 511ms · session-scan 256ms · agicodechannel 74ms · listen 5ms\n[server 15:25:53] js heap ceiling 4192 MB, machine 16 GB\n[server 15:25:53] agicodechannel: transports=websocket+webrtc strict=off rendezvous=wss://mirachannel.mirasim.ai/mirachannel/rendezvous — pair at http://localhost:49391/mirachannel/pair\nagicode serve: http://localhost:49391\nagicode-publish launcher: /Users/jin/Downloads/githome/V1.1/Mira/agicode-desktop/smoke-nologin/home/bin/agicode-publish → /opt/homebrew/Cellar/node/26.8.2/bin/node /Users/jin/Downloads/githome/V1.1/Mira/agicode-desktop/resources/publish-cli.cjs\nagicode launcher: /Users/jin/Downloads/githome/V1.1/Mira/agicode-desktop/smoke-nologin/home/bin/agicode → /opt/homebrew/Cellar/node/26.8.2/bin/node /Users/jin/Downloads/githome/V1.1/Mira/agicode-desktop/resources/server.cjs\n[server 15:25:53] im: no channels configured\n[server 15:25:53] ws-client-1 connected (127.0.0.1)\n[agicodechannel 15:25:54] [rendezvous-host] registering nodeId=b295eb099885915a at wss://mirachannel.mirasim.ai/mirachannel/rendezvous\n[agicodechannel 15:25:55] [rendezvous-host] registered nodeId=b295eb099885915a\n[server 15:25:59] ws-client-1 disconnected\n[server 15:25:59] server closed\n",
+    "stderrTail": "",
+    "success": true
+  },
+  "homeFilesAfterFresh": [
+    "account-bindings.json",
+    "agent-models/claude/db80c82c7a63f9fd661399a2e0a904499e23da945e71793c4cfb205309089de6.json",
+    "agicodechannel-v2/instance.json",
+    "artifact-lib/folder-groups.json",
+    "bin/agicode",
+    "bin/agicode-publish",
+    "cache/compile/v26.8.2-arm64-8d7ad2ee-501/035dd469",
+    "device.json",
+    "devices.json",
+    "diag/ev-2026123007.ndjson",
+    "docs/INDEX.md",
+    "docs/README.md",
+    "im-state.json",
+    "logs/server.log",
+    "privacy-folders.json",
+    "run/no-keychain/security",
+    "runtime/ccm/statusline-restored",
+    "schedules/setters.json",
+    "setting.json",
+    "setting.json.bak",
+    "themes/README.md",
+    "themes/_status.json",
+    "usage-readings.json"
+  ],
+  "seededLegacyLogin": {
+    "serverStarted": true,
+    "probe": {
+      "connected": true,
+      "frames": [
+        {
+          "type": "init",
+          "keys": [
+            "type",
+            "mode",
+            "workspace",
+            "agents",
+            "defaultAgent",
+            "sessionKey",
+            "promptWorktree",
+            "promptWorktreeBranch",
+            "prewarm",
+            "switchRoute",
+            "sessionPay",
+            "promptReceipt",
+            "operations",
+            "connectorProbe",
+            "docNotes",
+            "pageNotes",
+            "webPageNotes",
+            "htmlFileNotes",
+            "imageNotes",
+            "mediaNotes"
+          ],
+          "bytes": 3120
+        },
+        {
+          "type": "evalActors",
+          "keys": [
+            "type",
+            "actors"
+          ],
+          "bytes": 32
+        },
+        {
+          "type": "displayPrefs",
+          "keys": [
+            "type",
+            "showThinking",
+            "thinkingByAgent"
+          ],
+          "bytes": 220
+        },
+        {
+          "type": "appearance",
+          "keys": [
+            "type",
+            "device",
+            "record",
+            "at",
+            "devices"
+          ],
+          "bytes": 73
+        },
+        {
+          "type": "contributions",
+          "keys": [
+            "type",
+            "rev",
+            "rows",
+            "recommend"
+          ],
+          "bytes": 2584
+        },
+        {
+          "type": "relay",
+          "keys": [
+            "type",
+            "relay"
+          ],
+          "bytes": 592
+        },
+        {
+          "type": "relay",
+          "keys": [
+            "type",
+            "relay"
+          ],
+          "bytes": 605
+        },
+        {
+          "type": "relayLoginStatus",
+          "keys": [
+            "type",
+            "phase"
+          ],
+          "bytes": 42
+        },
+        {
+          "type": "relay",
+          "keys": [
+            "type",
+            "relay"
+          ],
+          "bytes": 605
+        },
+        {
+          "type": "relay",
+          "keys": [
+            "type",
+            "relay"
+          ],
+          "bytes": 605
+        },
+        {
+          "type": "devices",
+          "keys": [
+            "type",
+            "ok",
+            "devices",
+            "enrollment"
+          ],
+          "bytes": 287
+        },
+        {
+          "type": "relay",
+          "keys": [
+            "type",
+            "relay"
+          ],
+          "bytes": 605
+        },
+        {
+          "type": "agicodechannelPair",
+          "keys": [
+            "type",
+            "ok",
+            "pair"
+          ],
+          "bytes": 1671
+        },
+        {
+          "type": "agentRoutes",
+          "keys": [
+            "type",
+            "routes",
+            "pinned",
+            "keys",
+            "keyFirst"
+          ],
+          "bytes": 72
+        },
+        {
+          "type": "workspaces",
+          "keys": [
+            "type",
+            "workspaces"
+          ],
+          "bytes": 37
+        },
+        {
+          "type": "sessions",
+          "keys": [
+            "type",
+            "sessions",
+            "hasMore"
+          ],
+          "bytes": 49
+        },
+        {
+          "type": "state",
+          "keys": [
+            "type",
+            "state"
+          ],
+          "bytes": 2051
+        },
+        {
+          "type": "mcp",
+          "keys": [
+            "type",
+            "servers",
+            "catalog"
+          ],
+          "bytes": 3190
+        },
+        {
+          "type": "skills",
+          "keys": [
+            "type",
+            "skills",
+            "stores"
+          ],
+          "bytes": 15889
+        },
+        {
+          "type": "imConfig",
+          "keys": [
+            "type",
+            "config",
+            "channels"
+          ],
+          "bytes": 515
+        },
+        {
+          "type": "relay",
+          "keys": [
+            "type",
+            "relay"
+          ],
+          "bytes": 605
+        },
+        {
+          "type": "clis",
+          "keys": [
+            "type",
+            "clis",
+            "autoUpdate",
+            "agentList"
+          ],
+          "bytes": 3273
+        },
+        {
+          "type": "clis",
+          "keys": [
+            "type",
+            "clis",
+            "autoUpdate",
+            "agentList"
+          ],
+          "bytes": 3275
+        },
+        {
+          "type": "clis",
+          "keys": [
+            "type",
+            "clis",
+            "autoUpdate",
+            "agentList"
+          ],
+          "bytes": 3277
+        },
+        {
+          "type": "clis",
+          "keys": [
+            "type",
+            "clis",
+            "autoUpdate",
+            "agentList"
+          ],
+          "bytes": 3279
+        },
+        {
+          "type": "clis",
+          "keys": [
+            "type",
+            "clis",
+            "autoUpdate",
+            "agentList"
+          ],
+          "bytes": 3281
+        },
+        {
+          "type": "clis",
+          "keys": [
+            "type",
+            "clis",
+            "autoUpdate",
+            "agentList"
+          ],
+          "bytes": 3283
+        },
+        {
+          "type": "clis",
+          "keys": [
+            "type",
+            "clis",
+            "autoUpdate",
+            "agentList"
+          ],
+          "bytes": 3285
+        },
+        {
+          "type": "clis",
+          "keys": [
+            "type",
+            "clis",
+            "autoUpdate",
+            "agentList"
+          ],
+          "bytes": 3287
+        },
+        {
+          "type": "catalog",
+          "keys": [
+            "type",
+            "agent",
+            "models",
+            "effort",
+            "effortByModel",
+            "ownOnlyModels",
+            "defaultModel",
+            "defaultEffort"
+          ],
+          "bytes": 762
+        },
+        {
+          "type": "catalog",
+          "keys": [
+            "type",
+            "agent",
+            "models",
+            "effort",
+            "effortByModel",
+            "ownOnlyModels",
+            "unlistedDefault",
+            "defaultModel",
+            "defaultEffort",
+            "approvalMode",
+            "memories",
+            "thinkingDisplay",
+            "outputStyle",
+            "outputStyles",
+            "serviceTiers",
+            "serviceTiersByModel",
+            "serviceTier",
+            "contextWindow",
+            "autoCompactPercent"
+          ],
+          "bytes": 1981
+        },
+        {
+          "type": "usage",
+          "keys": [
+            "type",
+            "usage"
+          ],
+          "bytes": 1103
+        },
+        {
+          "type": "accounts",
+          "keys": [
+            "type",
+            "agent",
+            "accounts",
+            "defaultUsage",
+            "defaultSignedIn",
+            "defaultEmail",
+            "auto",
+            "defaultSessions",
+            "defaultLogout"
+          ],
+          "bytes": 167
+        },
+        {
+          "type": "accounts",
+          "keys": [
+            "type",
+            "agent",
+            "accounts",
+            "defaultUsage",
+            "defaultSignedIn",
+            "defaultEmail",
+            "auto",
+            "defaultSessions",
+            "defaultLogout",
+            "canResetQuota"
+          ],
+          "bytes": 187
+        },
+        {
+          "type": "accounts",
+          "keys": [
+            "type",
+            "agent",
+            "accounts",
+            "defaultUsage",
+            "defaultSignedIn",
+            "defaultEmail",
+            "defaultLogout"
+          ],
+          "bytes": 131
+        },
+        {
+          "type": "clis",
+          "keys": [
+            "type",
+            "clis",
+            "autoUpdate",
+            "agentList"
+          ],
+          "bytes": 3434
+        },
+        {
+          "type": "catalog",
+          "keys": [
+            "type",
+            "agent",
+            "models",
+            "effort",
+            "effortByModel",
+            "ownOnlyModels",
+            "defaultModel",
+            "defaultEffort",
+            "accessMode",
+            "approvalMode",
+            "askTool",
+            "planMode",
+            "thinkingDisplay",
+            "outputStyle",
+            "outputStyles",
+            "autoCompactPercent",
+            "autoCompactNative",
+            "autoCompactOwn",
+            "defaultSubAgent"
+          ],
+          "bytes": 1290
+        },
+        {
+          "type": "accounts",
+          "keys": [
+            "type",
+            "agent",
+            "accounts",
+            "defaultUsage",
+            "defaultSignedIn",
+            "defaultEmail",
+            "auto",
+            "defaultSessions"
+          ],
+          "bytes": 308
+        },
+        {
+          "type": "clis",
+          "keys": [
+            "type",
+            "clis",
+            "autoUpdate",
+            "agentList"
+          ],
+          "bytes": 3564
+        },
+        {
+          "type": "clis",
+          "keys": [
+            "type",
+            "clis",
+            "autoUpdate",
+            "agentList"
+          ],
+          "bytes": 3688
+        },
+        {
+          "type": "clis",
+          "keys": [
+            "type",
+            "clis",
+            "autoUpdate",
+            "agentList"
+          ],
+          "bytes": 3706
+        },
+        {
+          "type": "cliTools",
+          "keys": [
+            "type",
+            "tools"
+          ],
+          "bytes": 12746
+        }
+      ],
+      "initStateKeys": null,
+      "relayMode": "local",
+      "relay": {
+        "keys": [
+          "available",
+          "host",
+          "agent",
+          "mode",
+          "enabled",
+          "configured",
+          "tokenTail",
+          "relayStatus",
+          "credentiallessAgents",
+          "blocked",
+          "relayWindow",
+          "relayResetAt",
+          "network",
+          "usage",
+          "paid",
+          "history",
+          "login",
+          "loginProviders",
+          "loginProbe",
+          "reauthRequired",
+          "invite",
+          "experiments"
+        ],
+        "available": false,
+        "mode": "local",
+        "enabled": false,
+        "configured": false,
+        "tokenTail": null,
+        "login": null,
+        "loginProbe": {
+          "state": "offline"
+        }
+      },
+      "pair": {
+        "type": "agicodechannelPair",
+        "ok": true,
+        "hasNodeId": true,
+        "lanDirect": null,
+        "hostsCount": 0
+      },
+      "enrollment": {
+        "type": "devices",
+        "ok": true,
+        "hasCode": true
+      },
+      "relayLoginBlocked": {
+        "phase": "idle",
+        "url": null
+      }
+    },
+    "probeExit": 0,
+    "stdoutTail": "[server 15:26:00] logs → /Users/jin/Downloads/githome/V1.1/Mira/agicode-desktop/smoke-nologin/home/logs/server.log (level debug)\n[server 15:26:00] [chat] off: not a cloud machine and 「设为协作空间」 is off — no chat here, nothing written\n[server 15:26:00] [agicodechannel] [v2] remote desktop: off — the desktop is not shared from this computer yet\n[server 15:26:00] [agicodechannel] rendezvous enabled url=wss://mirachannel.mirasim.ai/mirachannel/rendezvous nodeId=b295eb099885915a\n[server 15:26:00] [agicodechannel] webrtc transport ready\n[server 15:26:00] agicode server v1.0.0: http://localhost:49391 (workdir /Users/jin/Downloads/githome/V1.1/Mira/agicode-desktop/smoke-nologin/work)\n[server 15:26:00] bound to 127.0.0.1 only (explicit --host / AGICODE_SERVER_HOST)\n[server 15:26:00] boot 281ms: shell-env 1ms · config 16ms · host.start 109ms · session-scan 111ms · agicodechannel 39ms · listen 5ms\n[server 15:26:00] js heap ceiling 4192 MB, machine 16 GB\n[server 15:26:00] agicodechannel: transports=websocket+webrtc strict=off rendezvous=wss://mirachannel.mirasim.ai/mirachannel/rendezvous — pair at http://localhost:49391/mirachannel/pair\nagicode serve: http://localhost:49391\nagicode-publish launcher: /Users/jin/Downloads/githome/V1.1/Mira/agicode-desktop/smoke-nologin/home/bin/agicode-publish → /opt/homebrew/Cellar/node/26.8.2/bin/node /Users/jin/Downloads/githome/V1.1/Mira/agicode-desktop/resources/publish-cli.cjs\nagicode launcher: /Users/jin/Downloads/githome/V1.1/Mira/agicode-desktop/smoke-nologin/home/bin/agicode → /opt/homebrew/Cellar/node/26.8.2/bin/node /Users/jin/Downloads/githome/V1.1/Mira/agicode-desktop/resources/server.cjs\n[server 15:26:00] im: no channels configured\n[server 15:26:00] ws-client-1 connected (127.0.0.1)\n[agicodechannel 15:26:01] [rendezvous-host] registering nodeId=b295eb099885915a at wss://mirachannel.mirasim.ai/mirachannel/rendezvous\n[agicodechannel 15:26:02] [rendezvous-host] registered nodeId=b295eb099885915a\n[server 15:26:06] ws-client-1 disconnected\n[server 15:26:06] server closed\n",
+    "stderrTail": "",
+    "success": true
+  },
+  "success": true
+}

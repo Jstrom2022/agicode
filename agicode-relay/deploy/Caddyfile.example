@@ -1,0 +1,13 @@
+# 将 relay.yourdomain.com 与随机路径替换为你自己的值
+# Caddy 会自动通过 Let's Encrypt 申请并续期 HTTPS 证书
+
+relay.yourdomain.com {
+    # 仅放行约定的随机路径，隐藏 /healthz 等其他路径
+    handle /r/replace-with-32-hex-random-token {
+        reverse_proxy 127.0.0.1:8787
+    }
+
+    handle {
+        respond 404
+    }
+}

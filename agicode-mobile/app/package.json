@@ -1,0 +1,32 @@
+{
+  "name": "agicode-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AgiCode mobile Capacitor application",
+  "scripts": {
+    "sync": "cap sync",
+    "sync:android": "cap sync android",
+    "sync:ios": "cap sync ios",
+    "build:android": "cd android && gradlew.bat assembleDebug",
+    "open:android": "cap open android",
+    "open:ios": "cap open ios"
+  },
+  "dependencies": {
+    "@aparajita/capacitor-secure-storage": "^9.0.0",
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/app": "^9.0.3",
+    "@capacitor/barcode-scanner": "^4.1.0",
+    "@capacitor/browser": "^9.0.3",
+    "@capacitor/core": "^9.2.1",
+    "@capacitor/device": "^9.0.3",
+    "@capacitor/filesystem": "^9.0.0",
+    "@capacitor/ios": "^9.2.1",
+    "@capacitor/keyboard": "^9.0.0",
+    "@capacitor/preferences": "^9.0.3",
+    "@capacitor/share": "^9.0.3",
+    "@capacitor/status-bar": "^9.0.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.1"
+  }
+}

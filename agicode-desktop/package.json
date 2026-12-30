@@ -1,0 +1,15 @@
+{
+  "name": "agicode-desktop-rebuild",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Build tooling for the decompiled AgiCode Electron desktop application",
+  "scripts": {
+    "package:win": "node scripts/package_desktop.mjs win32 x64",
+    "package:mac:x64": "node scripts/package_desktop.mjs darwin x64",
+    "package:mac:arm64": "node scripts/package_desktop.mjs darwin arm64"
+  },
+  "devDependencies": {
+    "@electron/asar": "^4.3.4",
+    "@electron/packager": "20.0.0"
+  }
+}

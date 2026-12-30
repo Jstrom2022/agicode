@@ -1,0 +1,51 @@
+{
+	"appId": "ai.agicode.app",
+	"appName": "AgiCode",
+	"webDir": "dist",
+	"backgroundColor": "#1c1b19",
+	"server": {
+		"androidScheme": "https"
+	},
+	"android": {
+		"allowMixedContent": true,
+		"includePlugins": [
+			"@aparajita/capacitor-secure-storage",
+			"@capacitor/app",
+			"@capacitor/barcode-scanner",
+			"@capacitor/browser",
+			"@capacitor/device",
+			"@capacitor/filesystem",
+			"@capacitor/keyboard",
+			"@capacitor/preferences",
+			"@capacitor/share",
+			"@capacitor/status-bar"
+		]
+	},
+	"ios": {
+		"scrollEnabled": false
+	},
+	"plugins": {
+		"Keyboard": {
+			"resize": "body",
+			"resizeOnFullScreen": true,
+			"style": "DARK"
+		},
+		"StatusBar": {
+			"overlaysWebView": true,
+			"style": "DARK",
+			"backgroundColor": "#222120"
+		}
+	},
+	"packageClassList": [
+		"SecureStorage",
+		"AppPlugin",
+		"CapacitorBarcodeScannerPlugin",
+		"CAPBrowserPlugin",
+		"DevicePlugin",
+		"FilesystemPlugin",
+		"KeyboardPlugin",
+		"PreferencesPlugin",
+		"SharePlugin",
+		"StatusBarPlugin"
+	]
+}

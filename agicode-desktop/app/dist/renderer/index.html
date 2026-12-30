@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en" data-motion-pending>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Both families, OS order: the default preference FOLLOWS the system (#1893), so the
+         native chrome before the bundle runs should too. desktop.css pins color-scheme per
+         data-theme once the store resolves the stored pick, which is what an explicit
+         light/dark pick rides. -->
+    <meta name="color-scheme" content="light dark" />
+    <!-- Inline empty icon: the window icon comes from the app bundle, so avoid a favicon.ico 404. -->
+    <link rel="icon" href="data:," />
+    <title>AgiCode</title>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-l+DngrnKqSRgxYDQyaVBz6Wdn50FskmRqCBtGDx/CAU=' 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: http://127.0.0.1:* http://localhost:*; media-src 'self' data: blob: agicode-media: http://127.0.0.1:* http://localhost:*; object-src 'self' http://127.0.0.1:* http://localhost:*; frame-src 'self' https: http://127.0.0.1:* http://localhost:*; font-src 'self' data:; connect-src 'self' blob: ws://127.0.0.1:* ws://localhost:* http://127.0.0.1:* http://localhost:* wss://mirachannel.mirasim.ai https://mirasim.ai" />
+    <style>
+      /* Pre-bundle paint, and the page's own floor for the whole session: theme.css paints
+         `body`, so nothing later overrides `html` — this is what overscroll and any gap
+         behind the body show.
+         The media query is the boot frame: the default preference follows the OS (#1893),
+         so a light desktop must not open on dark. The two attribute rules then take over
+         the moment the store writes `data-theme`, which is what makes an explicit pick
+         (or the OS flipping at sunset) move this color too — it used to be frozen dark.
+         FAMILY accuracy only: `data-theme` carries the family, not the named theme, so a
+         Solarized Light window overscrolls paper white rather than #fdf6e3. The dark value
+         is also the BrowserWindow backgroundColor in electron/main.ts, so boot stays one
+         continuous color end to end. */
+      html { background: #1c1b19; }
+      @media (prefers-color-scheme: light) { html { background: #ffffff; } }
+      html[data-theme='dark'] { background: #1c1b19; }
+      html[data-theme='light'] { background: #ffffff; }
+
+      /* Below the web entering animation. Keep the slow-load action reachable above it. */
+      html:not([data-theme]) #web-opening { color-scheme: light dark; }
+      #web-opening {
+        position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 16px;
+        font: 14px/1.5 system-ui, sans-serif; color: CanvasText; background: Canvas;
+      }
+      #web-opening:not([data-failed]) span:not(:empty)::before {
+        content: ""; display: inline-block; vertical-align: -2px; margin-right: 9px;
+        width: 13px; height: 13px; border: 2px solid #668aea55; border-top-color: #597ee0; border-radius: 50%;
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        #web-opening span::before { animation: web-opening-spin 1s linear infinite; }
+      }
+      @keyframes web-opening-spin { to { transform: rotate(360deg); } }
+      #web-opening button {
+        cursor: pointer; color: inherit; background: Canvas; font: inherit; padding: 8px 16px;
+        border: 1px solid color-mix(in srgb, currentColor 20%, transparent); border-radius: 8px;
+      }
+      #web-opening:not([data-failed]):has(~ [data-early-entering]) button {
+        position: fixed; bottom: 8vh; z-index: 201;
+      }
+      #web-opening[data-failed] { z-index: 202; }
+    </style>
+    <script type="module" crossorigin src="./assets/index-DxOhFqNN.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+    <link rel="modulepreload" crossorigin href="./assets/preload-helper-CmsKOCeN.js">
+  </head>
+  <body>
+    <div id="root"></div>
+    <!--
+      Boot guard (#1170) — the one failure React can never report.
+
+      The root error boundary catches anything thrown while RENDERING, but if the bundle itself
+      throws at import time (a bad build, a missing chunk in an OTA payload) then main.tsx never
+      runs, no boundary exists, and this page stays exactly what it is: an empty div over
+      `#1c1b19`. That is the black window users report — silent, with nothing on screen and
+      nothing written down.
+
+      So the guard is inline, before the module: plain ES5, no imports, nothing that can fail
+      for the same reason the app did. It remembers the first error, and if #root is still empty
+      when the deadline passes it says so on screen and hands the message to the shell (which
+      writes it into startup.log — the artefact we ask users for).
+
+      A deadline cannot tell "never" from "late": a slow first load (a cold Vite dep
+      optimisation, a disk scan on Windows) mounts the app AFTER the message is up. So the
+      message is its own overlay, a sibling of #root that never touches React's container, and
+      it removes itself the moment #root gets children. It used to be written INTO #root —
+      React cleared the text on mount but not the error page's inline style, so the whole
+      workbench rendered inside its padding: a band on top, margins, the footer pushed off.
+    -->
+    <script>
+      (function () {
+        var dev = !!document.querySelector('script[src*="/@vite/client"]');
+        // On /spaces the workbench downloads and the session resolves BEFORE #root mounts.
+        // Even the early animation is a separate root and can be waiting for a shared chunk.
+        // Give the browser a dependency-free first paint and a way to retry without declaring
+        // a slow download a crash. The installed shell and Vite keep their own deadlines below.
+        if (!dev && !window.agicode && /^https?:$/.test(location.protocol)) {
+          var container = document.getElementById('root');
+          var lang = navigator.language || '';
+          try { lang = localStorage.getItem('agicode-locale') || lang; } catch (_) {}
+          var copy = /^zh\b/i.test(lang)
+            ? { loading: '正在打开 AgiCode…', slow: '加载时间较长，请继续等待。', failed: 'AgiCode 加载失败', timeout: '加载超时，请检查网络连接。', reload: '重新载入' }
+            : /^ja\b/i.test(lang)
+              ? { loading: 'AgiCode を開いています…', slow: '読み込みに時間がかかっています。', failed: 'AgiCode を読み込めませんでした。', timeout: '読み込みがタイムアウトしました。', reload: '再読み込み' }
+              : { loading: 'Opening AgiCode…', slow: 'Taking longer than usual…', failed: 'AgiCode couldn’t load.', timeout: 'Loading timed out. Check your connection.', reload: 'Reload' };
+          var opening = document.createElement('div');
+          opening.id = 'web-opening';
+          var status = document.createElement('span');
+          status.setAttribute('role', 'status');
+          opening.appendChild(status);
+          var retry = document.createElement('button');
+          retry.textContent = copy.reload;
+          retry.onclick = function () { location.reload(); };
+          document.body.appendChild(opening);
+
+          var failed = false;
+          var show = function (stage) {
+            status.textContent = copy[stage];
+            if (stage !== 'loading' && !retry.parentNode) opening.appendChild(retry);
+            if (stage === 'failed' || stage === 'timeout') opening.setAttribute('data-failed', '');
+          };
+          // A broken entry module raises a non-bubbling resource error. Ignore failed
+          // images, fonts, etc. Dynamic imports report through unhandledrejection.
+          var onError = function (e) {
+            if (e.target !== window && !(e.target.tagName === 'SCRIPT' && e.target.type === 'module')) return;
+            failed = true;
+            if (retry.parentNode) show('failed');
+          };
+          addEventListener('error', onError, true);
+          addEventListener('unhandledrejection', onError);
+          var paint = setTimeout(function () { show('loading'); }, 600);
+          var slow = setTimeout(function () { show(failed ? 'failed' : 'slow'); }, 10000);
+          var timeout = setTimeout(function () { if (!failed) show('timeout'); }, 60000);
+          var mounted = new MutationObserver(function () {
+            if (container.isConnected && !container.childElementCount) return;
+            mounted.disconnect();
+            clearTimeout(paint);
+            clearTimeout(slow);
+            clearTimeout(timeout);
+            removeEventListener('error', onError, true);
+            removeEventListener('unhandledrejection', onError);
+            opening.remove();
+          });
+          mounted.observe(container, { childList: true });
+          // The zoom host replaces the whole body with a frame, which guards itself.
+          mounted.observe(document.body, { childList: true });
+          return;
+        }
+        var first = null;
+        var note = function (e) {
+          if (first) return;
+          var err = (e && (e.error || e.reason)) || null;
+          first = (err && (err.stack || err.message)) || (e && e.message) || 'unknown error';
+        };
+        addEventListener('error', note);
+        addEventListener('unhandledrejection', note);
+        // From the Vite dev server (its client tag is in <head>) a cold start serves hundreds of
+        // unbundled modules and routinely mounts 12–20 s in: there, with nothing thrown, keep
+        // waiting up to a minute instead of flashing 「界面没能启动」 on every debug launch. A
+        // recorded error, and the installed app, still say so at 10 s.
+        var started = Date.now();
+        var check = function () {
+          var root = document.getElementById('root');
+          if (!root || root.childElementCount > 0) return;
+          if (dev && !first && Date.now() - started < 60000) {
+            setTimeout(check, 2000);
+            return;
+          }
+          var zh = /^zh\b/i.test(navigator.language || '');
+          var msg = first || (zh ? '界面脚本没有启动。' : 'The interface script never started.');
+          try {
+            if (window.agicode && window.agicode.reportRendererError) {
+              window.agicode.reportRendererError('renderer never mounted', String(msg));
+            }
+          } catch (_) {}
+          // Its own background: the light-OS boot frame is white and this text is light.
+          var guard = document.createElement('div');
+          guard.setAttribute(
+            'style',
+            'position:fixed;inset:0;z-index:2147483647;overflow:auto;padding:10vh 24px;' +
+              'background:#1c1b19;color:#e8e6e3;' +
+              'font:13px/1.6 ui-sans-serif,-apple-system,"PingFang SC",sans-serif'
+          );
+          var h = document.createElement('h1');
+          h.textContent = zh ? '界面没能启动' : 'AgiCode could not draw its window';
+          h.setAttribute('style', 'margin:0 auto 12px;max-width:640px;font-size:17px');
+          var p = document.createElement('pre');
+          p.textContent = String(msg).split('\n').slice(0, 8).join('\n');
+          p.setAttribute(
+            'style',
+            'margin:0 auto;max-width:640px;padding:12px;border-radius:8px;background:rgba(0,0,0,.35);' +
+              'border:1px solid rgba(255,255,255,.1);font:11px/1.5 ui-monospace,Menlo,monospace;' +
+              'color:#f0b8a8;white-space:pre-wrap;word-break:break-word'
+          );
+          var b = document.createElement('button');
+          b.textContent = zh ? '重新载入' : 'Reload';
+          b.setAttribute(
+            'style',
+            'display:block;margin:14px auto 0;max-width:640px;padding:7px 14px;border-radius:8px;' +
+              'border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:inherit;' +
+              'font:inherit;cursor:pointer'
+          );
+          b.onclick = function () {
+            location.reload();
+          };
+          guard.appendChild(h);
+          guard.appendChild(p);
+          guard.appendChild(b);
+          document.body.appendChild(guard);
+          // Late, not never: the app mounted after all, so the message was wrong — take it down.
+          var watch = new MutationObserver(function () {
+            if (root.childElementCount === 0) return;
+            watch.disconnect();
+            if (guard.parentNode) guard.parentNode.removeChild(guard);
+          });
+          watch.observe(root, { childList: true });
+        };
+        setTimeout(check, 10000);
+      })();
+    </script>
+  </body>
+</html>

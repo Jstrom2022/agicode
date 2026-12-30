@@ -1,0 +1,25 @@
+import { SecureStorageBase } from './base.js';
+export declare class SecureStorageWeb extends SecureStorageBase {
+    protected internalGetItem(options: {
+        prefixedKey: string;
+    }): Promise<{
+        data: string | null;
+    }>;
+    protected internalSetItem(options: {
+        prefixedKey: string;
+        data: string;
+    }): Promise<void>;
+    protected internalRemoveItem(options: {
+        prefixedKey: string;
+    }): Promise<{
+        success: boolean;
+    }>;
+    protected internalClearItemsWithPrefix(options: {
+        prefix: string;
+    }): Promise<void>;
+    protected internalGetPrefixedKeys(options: {
+        prefix: string;
+    }): Promise<{
+        keys: string[];
+    }>;
+}

@@ -1,0 +1,2 @@
+function a(e){return e.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")}function i(e,r){return r?!0:/[A-ZÀ-Þ]/.test(e)}function s(e,r){let t=r.regex?e:a(e);r.wholeWord&&(t=`\\b(?:${t})\\b`);const n=r.smartCase===!1?!!r.caseSensitive:i(e,r.caseSensitive);try{return new RegExp(t,n?"g":"gi")}catch{return null}}function c(e,r){return r?e.replace(/\\([nrt\\])/g,(t,n)=>n==="n"?`
+`:n==="r"?"\r":n==="t"?"	":"\\"):e.replace(/\$/g,"$$$$")}export{c as r,s};

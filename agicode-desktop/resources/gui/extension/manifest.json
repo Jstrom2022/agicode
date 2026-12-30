@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "AgiCode",
+  "version": "0.1.8",
+  "default_locale": "en",
+  "description": "Connect Chrome to AgiCode or the open-source Computer Use MCP server so your agent can carry out the web tasks you authorize.",
+  "permissions": [
+    "debugger",
+    "tabs",
+    "downloads",
+    "tabGroups",
+    "storage",
+    "nativeMessaging",
+    "alarms"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_title": "AgiCode",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png"
+    },
+    "default_popup": "panel.html"
+  },
+  "options_ui": {
+    "page": "panel.html",
+    "open_in_tab": true
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAzMHK+tAtHlb92a25MhXjqbN4mSft325YvAYjzrj18O1GBFza1WxFnKXci3QHBbudnaAfTbiCf4o+3vgeh0eZfB+iI6DHxiy8ozk5QoFO8ePFxM8stKw19NgFKdVmH5qDFSAl4WDrcsOZFo0dkMNbk8kUQLW/BUuRNrBOpjSCppswfVRfDJB2BAEz//3cP3Qkh7STlXNZU+PdFvFSobuVFUY4IdebS4IY6bCwxZzYW9QuEioRsLZzQwzDl7sXbQgPtsLJwoLys8dfHpKpQIoQxAHwv98EwBS15bAi/pL4Ssp9PQ2mCYtnjoH04yvjCVgCnMJWFJOc3cX1y2Rg1i/8TwIDAQAB",
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'; connect-src ws://127.0.0.1:* ws://localhost:* http://127.0.0.1:* http://localhost:*"
+  },
+  "version_name": "0.1.8 (685f94e9cd92c760)"
+}

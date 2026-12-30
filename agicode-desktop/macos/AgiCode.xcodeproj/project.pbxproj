@@ -1,0 +1,419 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		369C349F321082A1F700060C /* AppKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F959EB8589D9F628FA43F865 /* AppKit.framework */; };
+		4144A636C61E0CFB71B738B8 /* Network.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FC1CC1625F46463D1317B304 /* Network.framework */; };
+		47D9B4B02482F6317C3FB254 /* MenuBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78AD99DBAD3D39014F6D1A88 /* MenuBuilder.swift */; };
+		5C7607F9D9BCED94B3789DF1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 720B14C4CB87663C5490D3A6 /* Assets.xcassets */; };
+		5F2BB67464CB0A41434E74AF /* NativeBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AB43FE256FD9541397A5E93 /* NativeBridge.swift */; };
+		68D02634AFDA145681A80581 /* ServerProcessManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B4383A3D8D5CF09F1121509 /* ServerProcessManager.swift */; };
+		69C23C09DC543ADFBDF946C3 /* LocalStaticServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59A4EF2F7DA72D0A441067FC /* LocalStaticServer.swift */; };
+		89BB1212F5C4F08F7E271B0B /* NativeBridgeScript.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55F3943918898C77FCFD03A7 /* NativeBridgeScript.swift */; };
+		A5FFEE7B8BB85DC91E884313 /* MainWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EC1BB289AEC26A485D19974 /* MainWindowController.swift */; };
+		A8815799343B34FE2D0AC400 /* StatusBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C5BB6C8628DA137CAF5916E /* StatusBarController.swift */; };
+		B084E4914C851CBCBAA56916 /* AgiCodeAppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5AFA510E2A319D28E9EB032 /* AgiCodeAppDelegate.swift */; };
+		BB2E6D7FFCA0A44E250B26B7 /* WebKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = ACC1AB29A20DE5E5E0D80C8B /* WebKit.framework */; };
+		E281FC7E19E554C9A4400885 /* UniformTypeIdentifiers.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 529D77F44709600EC72CE428 /* UniformTypeIdentifiers.framework */; };
+		E9F92C079DFA6A15F0F4F6BC /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 891AAD8EE5BA430BF6577822 /* main.swift */; };
+		ED841D2B937AE0FD964CF2B1 /* UserNotifications.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 74A9EE4EC51939E832B463B6 /* UserNotifications.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1C5BB6C8628DA137CAF5916E /* StatusBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBarController.swift; sourceTree = "<group>"; };
+		1EC1BB289AEC26A485D19974 /* MainWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainWindowController.swift; sourceTree = "<group>"; };
+		2157D9C9CDAD16ADAFAE2B3C /* AgiCode.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AgiCode.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3B4383A3D8D5CF09F1121509 /* ServerProcessManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerProcessManager.swift; sourceTree = "<group>"; };
+		4AB43FE256FD9541397A5E93 /* NativeBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeBridge.swift; sourceTree = "<group>"; };
+		529D77F44709600EC72CE428 /* UniformTypeIdentifiers.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UniformTypeIdentifiers.framework; path = System/Library/Frameworks/UniformTypeIdentifiers.framework; sourceTree = SDKROOT; };
+		55F3943918898C77FCFD03A7 /* NativeBridgeScript.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeBridgeScript.swift; sourceTree = "<group>"; };
+		59A4EF2F7DA72D0A441067FC /* LocalStaticServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalStaticServer.swift; sourceTree = "<group>"; };
+		720B14C4CB87663C5490D3A6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		74A9EE4EC51939E832B463B6 /* UserNotifications.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UserNotifications.framework; path = System/Library/Frameworks/UserNotifications.framework; sourceTree = SDKROOT; };
+		78AD99DBAD3D39014F6D1A88 /* MenuBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBuilder.swift; sourceTree = "<group>"; };
+		891AAD8EE5BA430BF6577822 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		ACC1AB29A20DE5E5E0D80C8B /* WebKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WebKit.framework; path = System/Library/Frameworks/WebKit.framework; sourceTree = SDKROOT; };
+		F5AFA510E2A319D28E9EB032 /* AgiCodeAppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgiCodeAppDelegate.swift; sourceTree = "<group>"; };
+		F959EB8589D9F628FA43F865 /* AppKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppKit.framework; path = System/Library/Frameworks/AppKit.framework; sourceTree = SDKROOT; };
+		FC1CC1625F46463D1317B304 /* Network.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Network.framework; path = System/Library/Frameworks/Network.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		17D75F4384D74985F672BB1B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				369C349F321082A1F700060C /* AppKit.framework in Frameworks */,
+				BB2E6D7FFCA0A44E250B26B7 /* WebKit.framework in Frameworks */,
+				4144A636C61E0CFB71B738B8 /* Network.framework in Frameworks */,
+				E281FC7E19E554C9A4400885 /* UniformTypeIdentifiers.framework in Frameworks */,
+				ED841D2B937AE0FD964CF2B1 /* UserNotifications.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0B44BF5DAE0A5CDB19B28B89 /* AgiCode */ = {
+			isa = PBXGroup;
+			children = (
+				F5AFA510E2A319D28E9EB032 /* AgiCodeAppDelegate.swift */,
+				720B14C4CB87663C5490D3A6 /* Assets.xcassets */,
+				59A4EF2F7DA72D0A441067FC /* LocalStaticServer.swift */,
+				891AAD8EE5BA430BF6577822 /* main.swift */,
+				1EC1BB289AEC26A485D19974 /* MainWindowController.swift */,
+				78AD99DBAD3D39014F6D1A88 /* MenuBuilder.swift */,
+				4AB43FE256FD9541397A5E93 /* NativeBridge.swift */,
+				55F3943918898C77FCFD03A7 /* NativeBridgeScript.swift */,
+				3B4383A3D8D5CF09F1121509 /* ServerProcessManager.swift */,
+				1C5BB6C8628DA137CAF5916E /* StatusBarController.swift */,
+			);
+			path = AgiCode;
+			sourceTree = "<group>";
+		};
+		1160081547F2DB0D4A96D428 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2157D9C9CDAD16ADAFAE2B3C /* AgiCode.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		371A8B74C818A88227690D69 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				F959EB8589D9F628FA43F865 /* AppKit.framework */,
+				FC1CC1625F46463D1317B304 /* Network.framework */,
+				529D77F44709600EC72CE428 /* UniformTypeIdentifiers.framework */,
+				74A9EE4EC51939E832B463B6 /* UserNotifications.framework */,
+				ACC1AB29A20DE5E5E0D80C8B /* WebKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		4BF1EA01DDEFEA30A5F27EC5 = {
+			isa = PBXGroup;
+			children = (
+				0B44BF5DAE0A5CDB19B28B89 /* AgiCode */,
+				371A8B74C818A88227690D69 /* Frameworks */,
+				1160081547F2DB0D4A96D428 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		EED446E65ED5D2774ADF16B1 /* AgiCode */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F2CC65D3320D1E6190604363 /* Build configuration list for PBXNativeTarget "AgiCode" */;
+			buildPhases = (
+				1EB23E60F56FBDF148247799 /* Sources */,
+				19B98AC8E53ECE1779024869 /* Resources */,
+				17D75F4384D74985F672BB1B /* Frameworks */,
+				3055B5946D4DDB162645ACF9 /* Sync AgiCode Web & Server Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AgiCode;
+			packageProductDependencies = (
+			);
+			productName = AgiCode;
+			productReference = 2157D9C9CDAD16ADAFAE2B3C /* AgiCode.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5F8DF3D51CD061B846590689 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					EED446E65ED5D2774ADF16B1 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = C961E23676F222519292F78F /* Build configuration list for PBXProject "AgiCode" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 4BF1EA01DDEFEA30A5F27EC5;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 1160081547F2DB0D4A96D428 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EED446E65ED5D2774ADF16B1 /* AgiCode */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		19B98AC8E53ECE1779024869 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5C7607F9D9BCED94B3789DF1 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		3055B5946D4DDB162645ACF9 /* Sync AgiCode Web & Server Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Sync AgiCode Web & Server Resources";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "bash \"${PROJECT_DIR}/Scripts/sync-resources.sh\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1EB23E60F56FBDF148247799 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B084E4914C851CBCBAA56916 /* AgiCodeAppDelegate.swift in Sources */,
+				69C23C09DC543ADFBDF946C3 /* LocalStaticServer.swift in Sources */,
+				A5FFEE7B8BB85DC91E884313 /* MainWindowController.swift in Sources */,
+				47D9B4B02482F6317C3FB254 /* MenuBuilder.swift in Sources */,
+				5F2BB67464CB0A41434E74AF /* NativeBridge.swift in Sources */,
+				89BB1212F5C4F08F7E271B0B /* NativeBridgeScript.swift in Sources */,
+				68D02634AFDA145681A80581 /* ServerProcessManager.swift in Sources */,
+				A8815799343B34FE2D0AC400 /* StatusBarController.swift in Sources */,
+				E9F92C079DFA6A15F0F4F6BC /* main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		13182EFE6AE4AED29BD5AD1A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "";
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1000000;
+				DEVELOPMENT_TEAM = WP3M36TK8M;
+				ENABLE_APP_SANDBOX = NO;
+				INFOPLIST_FILE = AgiCode/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.agicode.desktop;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		4259D691C377F330A5BB0DA0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "";
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1000000;
+				DEVELOPMENT_TEAM = WP3M36TK8M;
+				ENABLE_APP_SANDBOX = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				INFOPLIST_FILE = AgiCode/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.agicode.desktop;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		48A1B19B91BE76D16F79AB76 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = AgiCode;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F515FD719625C8BCC614D453 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = AgiCode;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C961E23676F222519292F78F /* Build configuration list for PBXProject "AgiCode" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				48A1B19B91BE76D16F79AB76 /* Debug */,
+				F515FD719625C8BCC614D453 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F2CC65D3320D1E6190604363 /* Build configuration list for PBXNativeTarget "AgiCode" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4259D691C377F330A5BB0DA0 /* Debug */,
+				13182EFE6AE4AED29BD5AD1A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5F8DF3D51CD061B846590689 /* Project object */;
+}

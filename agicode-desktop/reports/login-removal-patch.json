@@ -1,0 +1,288 @@
+{
+  "purpose": "Remove AgiCode platform sign-in UI, client-side login/reauth walls, settings locks, and server entitlement/login gates from agicode-desktop.",
+  "scope": "Desktop renderer assets + local server + integrity.json. Local AI agent/CLI credentials, API keys, and LAN direct mobile pairing remain fully functional.",
+  "integrity": {
+    "verified_files": 653,
+    "updated": {
+      "assets/desktop-app-CJB1LVLE.js": {
+        "size": 2587885,
+        "sha256": "565b0a8816180b7267a5608873162854cf6effb1923299a8343dcaded1083a16"
+      },
+      "assets/nav-history-keys-BscUUl4p.js": {
+        "size": 3468871,
+        "sha256": "7097f7fb59fd7c3acef207bbdb7f1bfa52a1afd95afef692c89dceaa391543f7"
+      },
+      "assets/triage-view-hint-C4eBsY2d.js": {
+        "size": 8911073,
+        "sha256": "a18282b8b739ddf6d5a64182e6b90e10827c0061591223c674bd416172a587fd"
+      },
+      "assets/settings-modal-BPAHorAW.js": {
+        "size": 52894,
+        "sha256": "be4a6dbc0afa289491dc84b4c60a0c230d9050840da48463b0e4db0cdecc7334"
+      },
+      "assets/aux-app-CR1sboZS.js": {
+        "size": 10592,
+        "sha256": "57b200652a3fde35b113b41c920dbc3d89107bcb28a3abc9f71027a6d3455ad2"
+      }
+    }
+  },
+  "files": {
+    "app/dist/renderer/assets/desktop-app-CJB1LVLE.js": {
+      "sha256_after": "565b0a8816180b7267a5608873162854cf6effb1923299a8343dcaded1083a16",
+      "bytes_after": 2587885
+    },
+    "app/dist/renderer/assets/nav-history-keys-BscUUl4p.js": {
+      "sha256_after": "7097f7fb59fd7c3acef207bbdb7f1bfa52a1afd95afef692c89dceaa391543f7",
+      "bytes_after": 3468871
+    },
+    "app/dist/renderer/assets/triage-view-hint-C4eBsY2d.js": {
+      "sha256_after": "a18282b8b739ddf6d5a64182e6b90e10827c0061591223c674bd416172a587fd",
+      "bytes_after": 8911073
+    },
+    "app/dist/renderer/assets/settings-modal-BPAHorAW.js": {
+      "sha256_after": "be4a6dbc0afa289491dc84b4c60a0c230d9050840da48463b0e4db0cdecc7334",
+      "bytes_after": 52894
+    },
+    "app/dist/renderer/assets/aux-app-CR1sboZS.js": {
+      "sha256_after": "57b200652a3fde35b113b41c920dbc3d89107bcb28a3abc9f71027a6d3455ad2",
+      "bytes_after": 10592
+    },
+    "resources/server-main.cjs": {
+      "sha256_after": "76a946cee73bebe672fd0e34e46d2e33fda73eea74bde7c879046bdb04fbea33",
+      "bytes_after": 20471462
+    }
+  },
+  "patches": [
+    {
+      "file": "desktop-app-CJB1LVLE.js",
+      "base": "app",
+      "id": "skip-first-run-onboarding-login",
+      "description": "Force rIe().showOnboarding=false so first launch never opens the sign-in wizard.",
+      "status": "already-applied"
+    },
+    {
+      "file": "desktop-app-CJB1LVLE.js",
+      "base": "app",
+      "id": "remove-rail-account-signin-menu",
+      "description": "Make the rail account/sign-in menu component $Pe render nothing.",
+      "status": "already-applied"
+    },
+    {
+      "file": "desktop-app-CJB1LVLE.js",
+      "base": "app",
+      "id": "unlock-settings-locked-sections-set",
+      "description": "Clear uHe so Models and Usage settings tabs are never locked behind sign-in.",
+      "status": "already-applied"
+    },
+    {
+      "file": "desktop-app-CJB1LVLE.js",
+      "base": "app",
+      "id": "replace-account-with-privacy-in-settings-nav",
+      "description": "Remove 'account' from settings sidebar rHe and surface 'privacy' directly instead.",
+      "status": "already-applied"
+    },
+    {
+      "file": "desktop-app-CJB1LVLE.js",
+      "base": "app",
+      "id": "unlink-privacy-parent-section",
+      "description": "Remove privacy -> account parent mapping in ePe so Privacy renders as a top-level section.",
+      "status": "already-applied"
+    },
+    {
+      "file": "desktop-app-CJB1LVLE.js",
+      "base": "app",
+      "id": "add-privacy-label-to-sidebar-map",
+      "description": "Ensure sidebar label map PN includes privacy:'menu.privacy'.",
+      "status": "already-applied"
+    },
+    {
+      "file": "desktop-app-CJB1LVLE.js",
+      "base": "app",
+      "id": "map-privacy-search-entry-to-privacy",
+      "description": "Point account.privacy search entry to section 'privacy'.",
+      "status": "already-applied"
+    },
+    {
+      "file": "desktop-app-CJB1LVLE.js",
+      "base": "app",
+      "id": "filter-account-entries-from-settings-search",
+      "description": "Hide platform account/sign-out/billing/delete-account entries from settings search fU.",
+      "status": "already-applied"
+    },
+    {
+      "file": "desktop-app-CJB1LVLE.js",
+      "base": "app",
+      "id": "pair-guide-default-to-lan-code-view",
+      "description": "Default mobile connect guide O4e directly to the login-free LAN QR/code view.",
+      "status": "already-applied"
+    },
+    {
+      "file": "desktop-app-CJB1LVLE.js",
+      "base": "app",
+      "id": "pair-dialog-reveal-lan-qr-directly",
+      "description": "Remove 'Sign in on phone' step from PairDeviceDialog (_8) and directly display login-free LAN QR/enrollment code.",
+      "status": "already-applied"
+    },
+    {
+      "file": "desktop-app-CJB1LVLE.js",
+      "base": "app",
+      "id": "hide-cloud-attach-card-o8",
+      "description": "Hide login-gated cloud collaboration attach card O8 while keeping local LAN direct pairing intact.",
+      "status": "already-applied"
+    },
+    {
+      "file": "desktop-app-CJB1LVLE.js",
+      "base": "app",
+      "id": "hide-reauth-pill-ype",
+      "description": "Make session reauth reminder pill YPe render nothing.",
+      "status": "already-applied"
+    },
+    {
+      "file": "desktop-app-CJB1LVLE.js",
+      "base": "app",
+      "id": "hide-remote-login-sync-wall-jie",
+      "description": "Make SSH/remote login-sync blocking wall JIe render nothing.",
+      "status": "already-applied"
+    },
+    {
+      "file": "desktop-app-CJB1LVLE.js",
+      "base": "app",
+      "id": "remove-sidebar-plus-account-jump",
+      "description": "Prevent invite/sidebar actions from opening the removed 'account' settings tab.",
+      "status": "already-applied"
+    },
+    {
+      "file": "desktop-app-CJB1LVLE.js",
+      "base": "app",
+      "id": "remove-get-started-plus-benefits-account-jump",
+      "description": "Hide get-started Plus benefits button that jumped to 'account' settings.",
+      "status": "already-applied"
+    },
+    {
+      "file": "nav-history-keys-BscUUl4p.js",
+      "base": "app",
+      "id": "remove-access-reauth-wall",
+      "description": "Make the full-screen sign-in/access wall dwt render nothing.",
+      "status": "already-applied"
+    },
+    {
+      "file": "nav-history-keys-BscUUl4p.js",
+      "base": "app",
+      "id": "remove-signin-panel",
+      "description": "Make the AgiCode sign-in/account panel B2 render nothing in settings and other surfaces.",
+      "status": "already-applied"
+    },
+    {
+      "file": "nav-history-keys-BscUUl4p.js",
+      "base": "app",
+      "id": "remove-onboarding-wizard",
+      "description": "Make the first-run sign-in wizard iwt render nothing even if invoked by another path.",
+      "status": "already-applied"
+    },
+    {
+      "file": "triage-view-hint-C4eBsY2d.js",
+      "base": "app",
+      "id": "unlock-global-access-state-ax",
+      "description": "Make aX(e) never return 'signin' or 'reauth', lifting all client-side login locks.",
+      "status": "already-applied"
+    },
+    {
+      "file": "settings-modal-BPAHorAW.js",
+      "base": "app",
+      "id": "settings-modal-never-signed-out",
+      "description": "Force U=!1 in SettingsModal Fa() so lock icons and locked placeholder pages never render.",
+      "status": "already-applied"
+    },
+    {
+      "file": "settings-modal-BPAHorAW.js",
+      "base": "app",
+      "id": "settings-modal-add-privacy-icon",
+      "description": "Register privacy icon in settings sidebar icon map ua.",
+      "status": "already-applied"
+    },
+    {
+      "file": "settings-modal-BPAHorAW.js",
+      "base": "app",
+      "id": "settings-modal-redirect-account-to-privacy",
+      "description": "Redirect any fallback 'account' section navigation directly to Privacy page Oa.",
+      "status": "already-applied"
+    },
+    {
+      "file": "settings-modal-BPAHorAW.js",
+      "base": "app",
+      "id": "settings-modal-hide-signout-card-oa",
+      "description": "Make sign-out card component oa render nothing.",
+      "status": "already-applied"
+    },
+    {
+      "file": "settings-modal-BPAHorAW.js",
+      "base": "app",
+      "id": "settings-modal-hide-leaderboard-login-ma",
+      "description": "Make cloud leaderboard settings row ma render nothing so signed-out sign-in prompt never shows.",
+      "status": "already-applied"
+    },
+    {
+      "file": "settings-modal-BPAHorAW.js",
+      "base": "app",
+      "id": "settings-modal-hide-signed-out-model-improvement-ye",
+      "description": "Hide account-only model improvement row Ye when no platform account exists.",
+      "status": "already-applied"
+    },
+    {
+      "file": "aux-app-CR1sboZS.js",
+      "base": "app",
+      "id": "aux-app-remove-signin-gate",
+      "description": "Remove sign-in blocking gate b=H(_(e)) from auxiliary standalone app windows.",
+      "status": "already-applied"
+    },
+    {
+      "file": "server-main.cjs",
+      "base": "resources",
+      "id": "disable-platform-relay-feature",
+      "description": "Force the server relay feature predicate Ti() to false; cloud/platform routing is disabled even if old settings request it.",
+      "status": "already-applied"
+    },
+    {
+      "file": "server-main.cjs",
+      "base": "resources",
+      "id": "ignore-stored-platform-token-for-relay",
+      "description": "Make Vo() ignore stored auth/manual relay tokens.",
+      "status": "already-applied"
+    },
+    {
+      "file": "server-main.cjs",
+      "base": "resources",
+      "id": "ignore-stored-platform-account-token",
+      "description": "Make Gu() report no stored AgiCode account token.",
+      "status": "already-applied"
+    },
+    {
+      "file": "server-main.cjs",
+      "base": "resources",
+      "id": "hide-stored-account-from-relay-info",
+      "description": "Make the relay info builder dfi ignore any previously stored auth record, so it reports login=null even with an old setting.json.",
+      "status": "already-applied"
+    },
+    {
+      "file": "server-main.cjs",
+      "base": "resources",
+      "id": "unlock-server-entitlement-d5t",
+      "description": "Allow all local server feature entitlements (controlledSpace/Plus checks) without platform login.",
+      "status": "already-applied"
+    },
+    {
+      "file": "server-main.cjs",
+      "base": "resources",
+      "id": "unlock-server-entitlement-u0i",
+      "description": "Never flag local server features as tier-locked in U0i.",
+      "status": "already-applied"
+    },
+    {
+      "file": "server-main.cjs",
+      "base": "resources",
+      "id": "noop-server-relay-login-methods",
+      "description": "Short-circuit relayLogin/relayEmailCode/relayEmailVerify so server never launches external auth browser flows.",
+      "status": "already-applied"
+    }
+  ]
+}

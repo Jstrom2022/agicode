@@ -1,0 +1,439 @@
+{
+  "purpose": "Disable 12 Mira cloud/website/auth/relay/feedback/update/gateway/PPE services in agicode-desktop while preserving remote pairing, docs-index, on-demand downloads, third-party connector OAuth, LAN pairing, and non-Mira external links.",
+  "integrity": {
+    "verified_files": 653,
+    "updated": {
+      "assets/triage-view-hint-C4eBsY2d.js": {
+        "size": 8911073,
+        "sha256": "a18282b8b739ddf6d5a64182e6b90e10827c0061591223c674bd416172a587fd"
+      },
+      "assets/nav-history-keys-BscUUl4p.js": {
+        "size": 3468871,
+        "sha256": "7097f7fb59fd7c3acef207bbdb7f1bfa52a1afd95afef692c89dceaa391543f7"
+      },
+      "assets/desktop-app-CJB1LVLE.js": {
+        "size": 2587885,
+        "sha256": "565b0a8816180b7267a5608873162854cf6effb1923299a8343dcaded1083a16"
+      },
+      "assets/bridge-CEX5SJU9.js": {
+        "size": 1536275,
+        "sha256": "7e2ea4474ecf45c69db764f9719ff075242a1cd52231b670adbf4a47ef4a2684"
+      },
+      "assets/client-BiJnwlE4.js": {
+        "size": 99499,
+        "sha256": "a47eaa5cba4fe3fe25b69a0fb41fb580170458b44f660d22c557dc2f535e49b2"
+      },
+      "assets/campaign-dialog-RA3K6Twp.js": {
+        "size": 13962,
+        "sha256": "cdd01b79812d557d9a11e3ba70132f9030b3271930466b9f133808ccf35fe048"
+      },
+      "assets/page-CLnomEv-.js": {
+        "size": 1875823,
+        "sha256": "5ef8fe43342987db8f049e525bea92ad579f99323e79f785a2433b8195765999"
+      },
+      "index.html": {
+        "size": 12851,
+        "sha256": "780604aef79a0358cc928b2c5f379ced13a65114d1b7c5ec5c2ff6f10e07cad9"
+      },
+      "quick-voice.html": {
+        "size": 2365,
+        "sha256": "00d4237b321e989d087dcd24fd47efb3fb7caa8f1c111ea0351cda5522a370d0"
+      },
+      "screenshot.html": {
+        "size": 1776,
+        "sha256": "7314611fd1164ef2469464639f07c6b742ebebd8da83bafdf720656650288cce"
+      },
+      "skylive.html": {
+        "size": 1944,
+        "sha256": "a3b78994e199d085476bd38eb37cf3c09fb8a6019f726e7b7dee431fc72707f1"
+      }
+    }
+  },
+  "files": {
+    "resources/server-main.cjs": {
+      "sha256_before": "76a946cee73bebe672fd0e34e46d2e33fda73eea74bde7c879046bdb04fbea33",
+      "sha256_after": "76a946cee73bebe672fd0e34e46d2e33fda73eea74bde7c879046bdb04fbea33",
+      "bytes_after": 20471462
+    },
+    "app/dist/main.cjs": {
+      "sha256_before": "542d73d6f3070e5133c4b64f433bbd95c01fe1f7c79ae83fa0a5f0ec80c78b41",
+      "sha256_after": "542d73d6f3070e5133c4b64f433bbd95c01fe1f7c79ae83fa0a5f0ec80c78b41",
+      "bytes_after": 1206029
+    },
+    "app/dist/renderer/assets/triage-view-hint-C4eBsY2d.js": {
+      "sha256_before": "a18282b8b739ddf6d5a64182e6b90e10827c0061591223c674bd416172a587fd",
+      "sha256_after": "a18282b8b739ddf6d5a64182e6b90e10827c0061591223c674bd416172a587fd",
+      "bytes_after": 8911073
+    },
+    "app/dist/renderer/assets/nav-history-keys-BscUUl4p.js": {
+      "sha256_before": "7097f7fb59fd7c3acef207bbdb7f1bfa52a1afd95afef692c89dceaa391543f7",
+      "sha256_after": "7097f7fb59fd7c3acef207bbdb7f1bfa52a1afd95afef692c89dceaa391543f7",
+      "bytes_after": 3468871
+    },
+    "app/dist/renderer/assets/desktop-app-CJB1LVLE.js": {
+      "sha256_before": "565b0a8816180b7267a5608873162854cf6effb1923299a8343dcaded1083a16",
+      "sha256_after": "565b0a8816180b7267a5608873162854cf6effb1923299a8343dcaded1083a16",
+      "bytes_after": 2587885
+    },
+    "app/dist/renderer/assets/bridge-CEX5SJU9.js": {
+      "sha256_before": "7e2ea4474ecf45c69db764f9719ff075242a1cd52231b670adbf4a47ef4a2684",
+      "sha256_after": "7e2ea4474ecf45c69db764f9719ff075242a1cd52231b670adbf4a47ef4a2684",
+      "bytes_after": 1536275
+    },
+    "app/dist/renderer/assets/client-BiJnwlE4.js": {
+      "sha256_before": "a47eaa5cba4fe3fe25b69a0fb41fb580170458b44f660d22c557dc2f535e49b2",
+      "sha256_after": "a47eaa5cba4fe3fe25b69a0fb41fb580170458b44f660d22c557dc2f535e49b2",
+      "bytes_after": 99499
+    },
+    "app/dist/renderer/assets/campaign-dialog-RA3K6Twp.js": {
+      "sha256_before": "cdd01b79812d557d9a11e3ba70132f9030b3271930466b9f133808ccf35fe048",
+      "sha256_after": "cdd01b79812d557d9a11e3ba70132f9030b3271930466b9f133808ccf35fe048",
+      "bytes_after": 13962
+    },
+    "app/dist/renderer/assets/page-CLnomEv-.js": {
+      "sha256_before": "5ef8fe43342987db8f049e525bea92ad579f99323e79f785a2433b8195765999",
+      "sha256_after": "5ef8fe43342987db8f049e525bea92ad579f99323e79f785a2433b8195765999",
+      "bytes_after": 1875823
+    },
+    "app/dist/renderer/index.html": {
+      "sha256_before": "780604aef79a0358cc928b2c5f379ced13a65114d1b7c5ec5c2ff6f10e07cad9",
+      "sha256_after": "780604aef79a0358cc928b2c5f379ced13a65114d1b7c5ec5c2ff6f10e07cad9",
+      "bytes_after": 12851
+    },
+    "app/dist/renderer/quick-voice.html": {
+      "sha256_before": "00d4237b321e989d087dcd24fd47efb3fb7caa8f1c111ea0351cda5522a370d0",
+      "sha256_after": "00d4237b321e989d087dcd24fd47efb3fb7caa8f1c111ea0351cda5522a370d0",
+      "bytes_after": 2365
+    },
+    "app/dist/renderer/screenshot.html": {
+      "sha256_before": "7314611fd1164ef2469464639f07c6b742ebebd8da83bafdf720656650288cce",
+      "sha256_after": "7314611fd1164ef2469464639f07c6b742ebebd8da83bafdf720656650288cce",
+      "bytes_after": 1776
+    },
+    "app/dist/renderer/skylive.html": {
+      "sha256_before": "a3b78994e199d085476bd38eb37cf3c09fb8a6019f726e7b7dee431fc72707f1",
+      "sha256_after": "a3b78994e199d085476bd38eb37cf3c09fb8a6019f726e7b7dee431fc72707f1",
+      "bytes_after": 1944
+    }
+  },
+  "patches": [
+    {
+      "file": "resources/server-main.cjs",
+      "id": "backend-ie-mira-egress-guard",
+      "description": "Block outbound HTTP calls in Ie() for all 12 disabled Mira services while preserving enroll-key, connectors OAuth, on-demand downloads, docs-index, trial-demo, and troubleshoot.md.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "backend-ur-mira-egress-guard",
+      "description": "Block low-level outbound HTTP calls in UR() (used by egress probe Spi/Bot/Xlr) for the 12 disabled Mira services.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "disable-login-providers-probe-rit",
+      "description": "Short-circuit Rit() so server never probes auth.mirasim.ai/auth/oauth/providers.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "disable-login-providers-refresh",
+      "description": "Keep refreshLoginProviders() strictly offline without contacting auth.mirasim.ai.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "disable-feedback-upload-ci",
+      "description": "Short-circuit _ci() so user feedback is never posted to relay.mirasim.ai/feedback.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "disable-site-handoff-far",
+      "description": "Short-circuit far() so getSiteHandoff never requests /api/auth/handoff or returns mira.pro/support.mirasim.ai links.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "block-mira-open-external-ws",
+      "description": "Block openExternal WS requests targeting Mira official/help/support domains while allowing non-Mira URLs.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "disable-auth-token-refresh-br",
+      "description": "Short-circuit br() so background Mira auth token renewal never runs.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "disable-auth-me-oge",
+      "description": "Short-circuit Oge() so /auth/me is never queried.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "disable-auth-profile-refresh-yor",
+      "description": "Short-circuit yor() so account profile refresh never contacts auth.mirasim.ai.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "disable-auth-ready-probe-oit",
+      "description": "Short-circuit Oit() so /signin/app and /auth/app-code/status probes never fire.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "disable-relay-invite-license-methods",
+      "description": "Short-circuit relayRedeemInvite and relayPreviewLicense host methods.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "disable-platform-relay-sle",
+      "description": "Short-circuit sle() so platform AI relay/skylive endpoints are never called.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "disable-platform-usage-limits-n1c",
+      "description": "Short-circuit N1c() so /v1/limits is never queried.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "disable-credit-activity-zoc",
+      "description": "Short-circuit zOc() and $ar() so /v1/credits/activity is never queried.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "disable-campaign-pay-link-zar",
+      "description": "Short-circuit Zar() so /v1/pay/campaign/my-link is never queried.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "disable-cloud-attach-predicates",
+      "description": "Force RSi() and SFe() to false so Cloud Attach never initializes or attaches.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "disable-cloud-attach-mirachannel-config-gjp",
+      "description": "Short-circuit Gjp() so /v1/mirachannel/config is never requested.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "disable-set-cloud-attach-handler",
+      "description": "Reject setCloudAttach calls without attaching to Mira cloud.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "disable-gateway-base-url-ect",
+      "description": "Force Ect() to return null, disabling /v2/gateway/{model,turn-capability/renew,events,usage-cap}.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "disable-managed-cloud-pod-gpl",
+      "description": "Force Gpl() to return null, disabling managed cloud container bootstrap/attest/heartbeat.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "disable-invite-signals-noc",
+      "description": "Force nOc() to false, disabling /api/invite/{config,signals,me,backfill,shares,nudges,materials}.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "disable-plugin-stats-fetch",
+      "description": "Short-circuit fetchStats() so /v2/plugins/stats is never queried.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "disable-plugin-installed-reports-vas",
+      "description": "Short-circuit Vas() so /v2/plugins/{installed,reports,reports/mine} never upload.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "disable-plugin-poke-qh",
+      "description": "Short-circuit Q_h() so /v2/plugins/poke is never called.",
+      "status": "already-applied"
+    },
+    {
+      "file": "resources/server-main.cjs",
+      "id": "disable-backend-ppe-noe",
+      "description": "Short-circuit noe() so PPE preview routing is never activated.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/main.cjs",
+      "id": "disable-electron-ppe-updater",
+      "description": "Force Qf() to false so Electron legacy shell never checks relay.mirasim.ai/v2/machines/ppe.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/main.cjs",
+      "id": "block-electron-mira-open-external",
+      "description": "Block shell.openExternal in xy() for Mira official/help/support domains while preserving non-Mira links.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/renderer/assets/triage-view-hint-C4eBsY2d.js",
+      "id": "disable-renderer-content-manifest-ye",
+      "description": "Short-circuit yE() so renderer never fetches cdn-assets.mirasim.ai/mirasim/content/manifest.json.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/renderer/assets/triage-view-hint-C4eBsY2d.js",
+      "id": "disable-connector-cdn-icons-j4r",
+      "description": "Make j4r() a no-op so connector icons are never resolved from cdn-assets.mirasim.ai.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/renderer/assets/triage-view-hint-C4eBsY2d.js",
+      "id": "clear-brand-mira-cdn-base-ofn",
+      "description": "Clear brand-mira CDN base ofn and guard bfn() against empty cdnBase so no CDN or relative 404 media requests occur.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/renderer/assets/triage-view-hint-C4eBsY2d.js",
+      "id": "guard-brand-mira-media-player-bfn",
+      "description": "Return null in bfn() when cdnBase is empty.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/renderer/assets/triage-view-hint-C4eBsY2d.js",
+      "id": "block-mira-links-in-_i",
+      "description": "Block Mira official/help/support URLs in _i() while allowing non-Mira external links.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/renderer/assets/triage-view-hint-C4eBsY2d.js",
+      "id": "block-mira-links-in-bbn",
+      "description": "Block Mira official/help/support URLs in Bbn() while allowing non-Mira external links.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/renderer/assets/triage-view-hint-C4eBsY2d.js",
+      "id": "disable-topup-download-external-jumps",
+      "description": "Disable x0e() top-up jump and hTe() mira.pro download jump.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/renderer/assets/triage-view-hint-C4eBsY2d.js",
+      "id": "disable-try-out-download-jump-hte",
+      "description": "Disable hTe() external jump to mira.pro/download.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/renderer/assets/nav-history-keys-BscUUl4p.js",
+      "id": "disable-onboarding-config-fetch-vie",
+      "description": "Short-circuit vIe() so mira.pro/config/onboarding.json is never fetched (falls back cleanly to bundled defaults).",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/renderer/assets/nav-history-keys-BscUUl4p.js",
+      "id": "clear-pricing-webp-urls-ml",
+      "description": "Clear ml pricing card image URLs so mira.pro/site/pricing/*.webp are never requested.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/renderer/assets/nav-history-keys-BscUUl4p.js",
+      "id": "disable-site-handoff-open-m9-hbt",
+      "description": "Short-circuit m9() and hbt() so mira.pro and support handoff pages are never opened.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/renderer/assets/desktop-app-CJB1LVLE.js",
+      "id": "remove-help-docs-mira-menu-item",
+      "description": "Remove the 'help:docs' menu item pointing to https://mira.pro/docs from IPe() while keeping local tips and setup items.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/renderer/assets/desktop-app-CJB1LVLE.js",
+      "id": "disable-changelog-external-link",
+      "description": "Make changelog click handler us() a no-op instead of opening mira.pro/changelog.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/renderer/assets/desktop-app-CJB1LVLE.js",
+      "id": "clear-forced-update-download-url-gre",
+      "description": "Clear GRe download URL and guard openExternal(GRe).",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/renderer/assets/desktop-app-CJB1LVLE.js",
+      "id": "guard-forced-update-download-click",
+      "description": "Avoid calling openExternal when GRe is empty.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/renderer/assets/bridge-CEX5SJU9.js",
+      "id": "block-mira-links-in-web-bridge-open-external",
+      "description": "Block Mira official/help/support URLs in web fallback openExternal while allowing other URLs.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/renderer/assets/client-BiJnwlE4.js",
+      "id": "disable-web-fallback-feedback-rn",
+      "description": "Short-circuit web-mode feedback sender rn() so it never posts to /feedback.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/renderer/assets/campaign-dialog-RA3K6Twp.js",
+      "id": "disable-campaign-dialog-site-handoff",
+      "description": "Prevent campaign dialog from issuing getSiteHandoff or opening mira.pro URLs.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/renderer/assets/page-CLnomEv-.js",
+      "id": "disable-page-brand-and-gift-mira-links",
+      "description": "Disable mira.pro brand and gift links inside embedded page template.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/renderer/assets/page-CLnomEv-.js",
+      "id": "disable-page-brand-onclick",
+      "description": "Prevent #brand click from calling openExternal('https://mira.pro').",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/renderer/assets/page-CLnomEv-.js",
+      "id": "disable-page-gift-open-external",
+      "description": "Prevent gift share button from opening mira.pro/gift.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/renderer/index.html",
+      "id": "tighten-csp-index.html",
+      "description": "Remove disabled Mira domains from img-src, media-src, and connect-src while preserving wss://mirachannel.mirasim.ai and https://mirasim.ai in connect-src.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/renderer/quick-voice.html",
+      "id": "tighten-csp-quick-voice.html",
+      "description": "Remove disabled Mira domains from img-src, media-src, and connect-src while preserving wss://mirachannel.mirasim.ai and https://mirasim.ai in connect-src.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/renderer/screenshot.html",
+      "id": "tighten-csp-screenshot.html",
+      "description": "Remove disabled Mira domains from img-src, media-src, and connect-src while preserving wss://mirachannel.mirasim.ai and https://mirasim.ai in connect-src.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/renderer/skylive.html",
+      "id": "tighten-csp-skylive.html",
+      "description": "Remove disabled Mira domains from img-src, media-src, and connect-src while preserving wss://mirachannel.mirasim.ai and https://mirasim.ai in connect-src.",
+      "status": "already-applied"
+    }
+  ]
+}

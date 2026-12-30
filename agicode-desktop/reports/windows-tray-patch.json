@@ -1,0 +1,58 @@
+{
+  "file": "app/dist/main.cjs",
+  "sha256_before": "255ca8a020bae056ed8600be2d13c9e075a3365d423f1bbdb877c28f4f25ccc4",
+  "sha256_after": "255ca8a020bae056ed8600be2d13c9e075a3365d423f1bbdb877c28f4f25ccc4",
+  "bytes_after": 1205987,
+  "patches": [
+    {
+      "id": "tray-strings-and-menu-builder",
+      "status": "already-applied",
+      "reason": "Add Show/Hide, Settings, Restart Local Server, and local server status strings and menu rows; skip macOS-only Tray.setTitle on win32."
+    },
+    {
+      "id": "tray-menu-layout-and-handlers",
+      "status": "already-applied",
+      "reason": "Build tray menu rows with server status, Show/Hide toggle, Settings, Restart Local Server, and Quit; make Tray updates win32-safe."
+    },
+    {
+      "id": "force-win32-close-to-tray",
+      "status": "already-applied",
+      "reason": "Force close action to 'tray' on win32 and restore full s8 close decision so closing the last window hides to tray while quitting closes cleanly."
+    },
+    {
+      "id": "force-win32-tray-icon-show",
+      "status": "already-applied",
+      "reason": "Force tray icon visibility preference to 'show' on win32 so the system tray icon is always resident."
+    },
+    {
+      "id": "tray-icon-fallback-paths",
+      "status": "already-applied",
+      "reason": "Add local payload resources/ and assets/ icon fallback paths for dev and packaged win32 runs."
+    },
+    {
+      "id": "tray-state-and-actions",
+      "status": "already-applied",
+      "reason": "Pass locale, server status, and windowVisible in rr() and wire Show/Hide, Settings, and Restart Local Server callbacks in F$()."
+    },
+    {
+      "id": "window-visibility-tray-sync",
+      "status": "already-applied",
+      "reason": "Refresh tray menu Show/Hide label when main window hides to tray, shows, minimizes, restores, or closes."
+    },
+    {
+      "id": "server-status-tray-sync",
+      "status": "already-applied",
+      "reason": "Refresh tray server status and tooltip whenever local server status changes."
+    },
+    {
+      "id": "relaunch-destroy-tray",
+      "status": "already-applied",
+      "reason": "Destroy tray icon cleanly before exiting on relaunch to prevent stale Windows tray icons."
+    },
+    {
+      "id": "quit-destroy-tray-and-bounded-shutdown",
+      "status": "already-applied",
+      "reason": "Destroy tray icon on real app quit (before-quit and will-quit) and bound async service shutdown with a 10s timeout so quitting from tray never hangs."
+    }
+  ]
+}

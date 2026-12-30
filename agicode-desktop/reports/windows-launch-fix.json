@@ -1,0 +1,9 @@
+{
+  "file": "app/dist/main.cjs",
+  "status": "already-applied",
+  "sha256_before": "255ca8a020bae056ed8600be2d13c9e075a3365d423f1bbdb877c28f4f25ccc4",
+  "sha256_after": "255ca8a020bae056ed8600be2d13c9e075a3365d423f1bbdb877c28f4f25ccc4",
+  "bytes_after": 1205987,
+  "reason": "Stock Electron 45.4.1 exits before first window on elevated Administrator Windows sessions unless Chromium sandbox is disabled. Original AgiCode runtime did not exhibit this; applying in-process switch only on win32.",
+  "snippet": "/* AgiCode win32 launch fix: no-sandbox */try{const __agicodeElectron=require(\"electron\");if(process.platform===\"win32\"&&__agicodeElectron&&__agicodeElectron.app&&__agicodeElectron.app.commandLine)__agicodeElectron.app.commandLine.appendSwitch(\"no-sandbox\")}catch{};"
+}

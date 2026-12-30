@@ -1,0 +1,37 @@
+# 将 relay.yourdomain.com、证书路径与随机路径替换为你自己的值
+
+map $http_upgrade $connection_upgrade {
+    default upgrade;
+    ''      close;
+}
+
+server {
+    listen 443 ssl http2;
+    listen [::]:443 ssl http2;
+    server_name relay.yourdomain.com;
+
+    ssl_certificate     /etc/letsencrypt/live/relay.yourdomain.com/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/relay.yourdomain.com/privkey.pem;
+
+    # 仅精确放行约定的随机路径
+    location = /r/replace-with-32-hex-random-token {
+        proxy_pass http://127.0.0.1:8787;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection $connection_upgrade;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+
+        # 关闭缓冲并设置合理的长连接超时（服务端心跳为 25s）
+        proxy_buffering off;
+        proxy_read_timeout 300s;
+        proxy_send_timeout 300s;
+        client_max_body_size 16m;
+    }
+
+    location / {
+        return 404;
+    }
+}

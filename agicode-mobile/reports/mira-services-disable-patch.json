@@ -1,0 +1,196 @@
+{
+  "purpose": "Disable 12 Mira cloud/website/auth/relay/update/feedback services in agicode-mobile while preserving remote pairing, docs-index, third-party connector OAuth, LAN pairing, and non-Mira external links.",
+  "synced_platforms": {
+    "android": [
+      "agicode-build.json",
+      "index.html",
+      "assets/index-BEhxys8r.js"
+    ],
+    "ios": [
+      "agicode-build.json",
+      "index.html",
+      "assets/index-BEhxys8r.js"
+    ]
+  },
+  "files": {
+    "app/dist/agicode-build.json": {
+      "sha256_before": "bccc57e49dd0402ae4f7b6bf57257c4d69f81644291619f504d543e3b7e8bdca",
+      "sha256_after": "bccc57e49dd0402ae4f7b6bf57257c4d69f81644291619f504d543e3b7e8bdca",
+      "bytes_after": 76
+    },
+    "app/dist/index.html": {
+      "sha256_before": "659b3e5651f085feefe104222915d5d3821fbc746a48f86e8fd9974ca0a66b3c",
+      "sha256_after": "659b3e5651f085feefe104222915d5d3821fbc746a48f86e8fd9974ca0a66b3c",
+      "bytes_after": 3736
+    },
+    "app/dist/assets/index-BEhxys8r.js": {
+      "sha256_before": "1609f4ebfb0ee31fd5cbc1d2ea25221e2bb0147ddb93e19ca6e728a05788acdc",
+      "sha256_after": "1609f4ebfb0ee31fd5cbc1d2ea25221e2bb0147ddb93e19ca6e728a05788acdc",
+      "bytes_after": 18179390
+    }
+  },
+  "patches": [
+    {
+      "file": "app/dist/agicode-build.json",
+      "id": "clear-android-update-feed-build-json",
+      "description": "Set updateFeed to empty string in agicode-build.json.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/index.html",
+      "id": "disable-cold-start-relay-auth-warm",
+      "description": "Stop cold-start CapacitorHttp pre-warming of hint.relay and hint.auth in index.html.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/assets/index-BEhxys8r.js",
+      "id": "disable-android-update-check-rj",
+      "description": "Force RJ() to false so Android release update feed is never checked.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/assets/index-BEhxys8r.js",
+      "id": "disable-content-manifest-iae",
+      "description": "Short-circuit iae() so cdn-assets.mirasim.ai/mirasim/content/manifest.json is never fetched.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/assets/index-BEhxys8r.js",
+      "id": "disable-connector-cdn-icons-axa",
+      "description": "Make AXa() a no-op so connector icons are never loaded from cdn-assets.mirasim.ai.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/assets/index-BEhxys8r.js",
+      "id": "clear-brand-mira-cdn-base-s3u",
+      "description": "Clear brand-mira CDN base S3u so no CDN media URLs are constructed.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/assets/index-BEhxys8r.js",
+      "id": "guard-brand-mira-media-player-w3u",
+      "description": "Return null in W3u() when cdnBase is empty to avoid relative 404 media requests.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/assets/index-BEhxys8r.js",
+      "id": "disable-onboarding-config-fetch-llu",
+      "description": "Short-circuit llu() so mira.pro/config/onboarding.json is never fetched.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/assets/index-BEhxys8r.js",
+      "id": "clear-pricing-webp-urls-t7",
+      "description": "Clear t7 pricing card image URLs so mira.pro/site/pricing/*.webp are never fetched.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/assets/index-BEhxys8r.js",
+      "id": "disable-login-providers-probe-zsr",
+      "description": "Short-circuit zsr() so auth.mirasim.ai/auth/oauth/providers is never probed.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/assets/index-BEhxys8r.js",
+      "id": "block-mira-cloud-http-cu",
+      "description": "Block Mira cloud HTTP requests in Cu() while preserving /v1/machines/enroll-key, /auth/connectors/*, and docs-index.json.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/assets/index-BEhxys8r.js",
+      "id": "block-mira-cloud-http-zat",
+      "description": "Block Mira cloud HTTP requests in ZAt() (used by auth ticket polling).",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/assets/index-BEhxys8r.js",
+      "id": "disable-site-handoff-j7n",
+      "description": "Short-circuit j7n() so mobile never requests getSiteHandoff or opens mira.pro.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/assets/index-BEhxys8r.js",
+      "id": "disable-site-handoff-api-ur",
+      "description": "Short-circuit $ur() so /api/auth/handoff is never called.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/assets/index-BEhxys8r.js",
+      "id": "disable-mira-site-open-jw-vur",
+      "description": "Short-circuit jW() and Vur() so mira.pro and mira.pro/support never open.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/assets/index-BEhxys8r.js",
+      "id": "block-mira-links-in-sl",
+      "description": "Block Mira official/help/support URLs in sl() while allowing non-Mira external links.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/assets/index-BEhxys8r.js",
+      "id": "block-mira-links-in-i8u",
+      "description": "Block Mira official/help/support URLs in i8u() while allowing non-Mira external links.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/assets/index-BEhxys8r.js",
+      "id": "disable-topup-and-download-jumps-rt-dqe",
+      "description": "Short-circuit rT() top-up jump and dQe() mira.pro download jump.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/assets/index-BEhxys8r.js",
+      "id": "disable-try-out-download-jump-dqe",
+      "description": "Short-circuit dQe() mira.pro download link.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/assets/index-BEhxys8r.js",
+      "id": "block-mira-links-in-aar",
+      "description": "Block Mira domains in Aar() browser opener while preserving non-Mira links.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/assets/index-BEhxys8r.js",
+      "id": "block-mira-links-in-qut",
+      "description": "Block Mira domains in Qut() browser opener while preserving non-Mira links.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/assets/index-BEhxys8r.js",
+      "id": "block-mira-links-in-zbr",
+      "description": "Block Mira domains in ZBr() browser opener while preserving non-Mira links.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/assets/index-BEhxys8r.js",
+      "id": "block-mira-links-in-nse",
+      "description": "Block Mira domains in Nse() browser opener while preserving non-Mira links.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/assets/index-BEhxys8r.js",
+      "id": "block-mira-links-in-w0n",
+      "description": "Block Mira domains in w0n() browser opener while preserving non-Mira links.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/assets/index-BEhxys8r.js",
+      "id": "block-mira-links-in-lqe",
+      "description": "Block Mira domains in Lqe() browser opener while preserving non-Mira links.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/assets/index-BEhxys8r.js",
+      "id": "block-mira-links-in-gor",
+      "description": "Block Mira domains in gOr() browser opener while preserving non-Mira links.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/assets/index-BEhxys8r.js",
+      "id": "block-mira-links-in-u3u-external",
+      "description": "Block Mira domains in U3u onOpenExternal callback while preserving non-Mira links.",
+      "status": "already-applied"
+    }
+  ]
+}

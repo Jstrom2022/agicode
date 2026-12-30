@@ -1,0 +1,97 @@
+{
+  "purpose": "Remove AgiCode platform sign-in screens, login gates, and cloud login prompts from agicode-mobile.",
+  "bundle": {
+    "path": "app/dist/assets/index-BEhxys8r.js",
+    "sha256_before": "1609f4ebfb0ee31fd5cbc1d2ea25221e2bb0147ddb93e19ca6e728a05788acdc",
+    "sha256_after": "1609f4ebfb0ee31fd5cbc1d2ea25221e2bb0147ddb93e19ca6e728a05788acdc",
+    "bytes_after": 18179390,
+    "syntax_check": "ok"
+  },
+  "patches": [
+    {
+      "id": "kkr-allow-boot-connect-without-login",
+      "description": "Allow boot-time auto-connection to already-paired local hosts without platform sign-in.",
+      "status": "already-applied"
+    },
+    {
+      "id": "xwr-allow-switch-host-without-login",
+      "description": "Remove !m.current login gate in host switching/connecting callback P.",
+      "status": "already-applied"
+    },
+    {
+      "id": "xwr-allow-deeplink-pair-without-login",
+      "description": "Allow agicode:// deep-link pairing codes without requiring platform sign-in first.",
+      "status": "already-applied"
+    },
+    {
+      "id": "xwr-render-pair-home-no-login-wall",
+      "description": "Bypass full-screen login wall iat in XWr and go directly to code/QR pairing zCs or main chat Zqr.",
+      "status": "already-applied"
+    },
+    {
+      "id": "qcs-always-render-code-pairing-sheet",
+      "description": "Always render code/QR pairing sheet zCs (without onUseAccount) regardless of sheet route.",
+      "status": "already-applied"
+    },
+    {
+      "id": "yqe-strip-account-pair-prop",
+      "description": "Do not pass onAccountPair from shell wrapper Yqe into settings drawer sWr.",
+      "status": "already-applied"
+    },
+    {
+      "id": "disable-iat-login-screen",
+      "description": "Make platform sign-in screen component iat render nothing as a fallback guard.",
+      "status": "already-applied"
+    },
+    {
+      "id": "disable-s9s-account-card",
+      "description": "Hide platform account/sign-in card S9s in settings drawers and root pages.",
+      "status": "already-applied"
+    },
+    {
+      "id": "disable-gys-cloud-signin-card",
+      "description": "Hide cloud sign-in card Gys in host lists and machine switchers.",
+      "status": "already-applied"
+    },
+    {
+      "id": "j9r-replace-signin-action-with-switch",
+      "description": "Replace signed-out sign-in CTA in disconnect error card j9r with switch machine action.",
+      "status": "already-applied"
+    },
+    {
+      "id": "bzr-hide-cloud-linked-entry",
+      "description": "Hide cloud-only Linked Accounts row in connected settings root Bzr.",
+      "status": "already-applied"
+    },
+    {
+      "id": "bzr-hide-labs-leaderboard-entry",
+      "description": "Hide Labs row in connected settings root Bzr since it only hosts the cloud leaderboard.",
+      "status": "already-applied"
+    },
+    {
+      "id": "for-strip-signin-callback",
+      "description": "Do not propagate onSignIn button handlers inside FOr/xOr/bOr/fOr linked-account views.",
+      "status": "already-applied"
+    },
+    {
+      "id": "l9s-hide-signed-out-model-improvement",
+      "description": "Only render account-bound model improvement toggle in privacy settings L9s when an account exists.",
+      "status": "already-applied"
+    },
+    {
+      "id": "disable-elr-leaderboard",
+      "description": "Disable cloud leaderboard settings block ELr.",
+      "status": "already-applied"
+    },
+    {
+      "id": "disable-iwr-migration-dialog",
+      "description": "Disable legacy account migration dialog IWr.",
+      "status": "already-applied"
+    },
+    {
+      "id": "disable-hwr-cloud-notices",
+      "description": "Disable cloud notices fetcher/banner HWr to avoid unnecessary relay.mirasim.ai/notices requests.",
+      "status": "already-applied"
+    }
+  ]
+}

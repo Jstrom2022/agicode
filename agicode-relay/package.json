@@ -1,0 +1,18 @@
+{
+  "name": "agicode-relay",
+  "version": "1.0.0",
+  "description": "Lightweight self-hosted WebSocket rendezvous and E2E relay broker for AgiCode Desktop & Mobile.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test test/*.test.mjs",
+    "gen-path": "node -e \"console.log('/r/' + require('node:crypto').randomBytes(16).toString('hex'))\""
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

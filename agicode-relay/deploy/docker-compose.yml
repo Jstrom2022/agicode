@@ -1,0 +1,20 @@
+services:
+  agicode-relay:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    container_name: agicode-relay
+    restart: unless-stopped
+    environment:
+      HOST: "0.0.0.0"
+      PORT: "8787"
+      # 建议替换为 `npm run gen-path` 生成的随机路径，并与 Caddy/Nginx 保持一致
+      RELAY_PATH: "${RELAY_PATH:-/mirachannel/rendezvous}"
+      HEALTH_PATH: "${HEALTH_PATH:-/healthz}"
+      ALLOWED_NODE_IDS: "${ALLOWED_NODE_IDS:-}"
+      HEARTBEAT_MS: "${HEARTBEAT_MS:-25000}"
+      MAX_PAYLOAD_BYTES: "${MAX_PAYLOAD_BYTES:-16777216}"
+    ports:
+      # 默认仅暴露给宿主机反向代理（Caddy / Nginx）
+      - "127.0.0.1:8787:8787"
+    mem_limit: 128m

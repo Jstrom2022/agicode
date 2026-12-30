@@ -1,0 +1,4 @@
+owner: agicode-ai
+repo: agicode
+provider: github
+updaterCacheDirName: '@agicodedesktop-updater'

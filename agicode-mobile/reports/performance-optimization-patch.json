@@ -1,0 +1,52 @@
+{
+  "purpose": "Reduce background GPU/animation power usage on mobile when hidden or unfocused.",
+  "synced_platforms": {
+    "android": [
+      "index-BEhxys8r.js",
+      "index-CYSJzkGX.css",
+      "index-CYSJzkGX.flat.css"
+    ],
+    "ios": [
+      "index-BEhxys8r.js",
+      "index-CYSJzkGX.css",
+      "index-CYSJzkGX.flat.css"
+    ]
+  },
+  "files": {
+    "app/dist/assets/index-BEhxys8r.js": {
+      "sha256_before": "1609f4ebfb0ee31fd5cbc1d2ea25221e2bb0147ddb93e19ca6e728a05788acdc",
+      "sha256_after": "1609f4ebfb0ee31fd5cbc1d2ea25221e2bb0147ddb93e19ca6e728a05788acdc",
+      "bytes_after": 18179390
+    },
+    "app/dist/assets/index-CYSJzkGX.css": {
+      "sha256_before": "fdd16733ec5352cc7e8ba55563392a0891e1198de3c09fabe996ab848c943863",
+      "sha256_after": "fdd16733ec5352cc7e8ba55563392a0891e1198de3c09fabe996ab848c943863",
+      "bytes_after": 1654556
+    },
+    "app/dist/assets/index-CYSJzkGX.flat.css": {
+      "sha256_before": "999c5efba480e2d4092a278c10874677949a78568aec11f6729034ef622f0902",
+      "sha256_after": "999c5efba480e2d4092a278c10874677949a78568aec11f6729034ef622f0902",
+      "bytes_after": 3178406
+    }
+  },
+  "patches": [
+    {
+      "file": "app/dist/assets/index-BEhxys8r.js",
+      "id": "pause-infinite-animations-on-mobile-hidden",
+      "description": "Shorten unfocused animation pause grace from 20s to 5s and pause infinite animations immediately when document.hidden becomes true on touch devices.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/assets/index-CYSJzkGX.css",
+      "id": "hidden-animation-pause-index-CYSJzkGX.css",
+      "description": "Pause CSS animations when root has data-agicode-hidden='1'.",
+      "status": "already-applied"
+    },
+    {
+      "file": "app/dist/assets/index-CYSJzkGX.flat.css",
+      "id": "hidden-animation-pause-index-CYSJzkGX.flat.css",
+      "description": "Pause CSS animations when root has data-agicode-hidden='1'.",
+      "status": "already-applied"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+App/build
+App/Pods
+App/output
+# Keep pre-synced Web assets and Capacitor config for self-contained Xcode builds
+# App/App/public
+DerivedData
+xcuserdata
+
+# Cordova plugins for Capacitor
+capacitor-cordova-ios-plugins
+
+# Keep Capacitor config files tracked for self-contained builds
+# App/App/capacitor.config.json
+# App/App/config.xml

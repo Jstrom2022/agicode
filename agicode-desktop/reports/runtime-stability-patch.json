@@ -1,0 +1,12 @@
+{
+  "patches": [
+    {
+      "file": "resources/server.cjs",
+      "id": "guard-fs-watch-error-events",
+      "status": "already-applied",
+      "sha256_before": "e9b5df52931d7ca94090666c531b3929cb6982b21ab24d2adc25132c993b1ee8",
+      "sha256_after": "e9b5df52931d7ca94090666c531b3929cb6982b21ab24d2adc25132c993b1ee8",
+      "reason": "Node FSWatcher emitted EPERM asynchronously on restricted Windows token and crashed local server; guard attaches an error listener to every callback-style fs.watch watcher."
+    }
+  ]
+}

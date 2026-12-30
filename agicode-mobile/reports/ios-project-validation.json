@@ -1,0 +1,182 @@
+{
+  "platform_build_performed": true,
+  "xcode_version": "Xcode 27.3 / Build version 27C47",
+  "reason": "xcodebuild iphonesimulator succeeded (Xcode 27.3 / Build version 27C47).",
+  "project": {
+    "bundle_id": "ai.agicode.app",
+    "marketing_version": "1.0.0",
+    "build_number": "1000000",
+    "deployment_target": "16.0",
+    "swift_files": [
+      "AgiCodeBridgeViewController.swift",
+      "App.swift",
+      "AppDelegate.swift",
+      "CapacitorView.swift",
+      "Plugins/LandscapeLockPlugin.swift",
+      "Plugins/SaveToPhotosPlugin.swift",
+      "Plugins/TouchFeedbackPlugin.swift",
+      "Plugins/WindowFloorPlugin.swift",
+      "SceneDelegate.swift"
+    ],
+    "custom_plugins": [
+      "LandscapeLockPlugin.swift",
+      "SaveToPhotosPlugin.swift",
+      "TouchFeedbackPlugin.swift",
+      "WindowFloorPlugin.swift"
+    ],
+    "all_expected_custom_plugins_present": true,
+    "has_shared_scheme": true,
+    "has_legacy_cocoapods_flag": false,
+    "simulator_adhoc_signing_configured": true,
+    "uses_local_spm_package": true
+  },
+  "info_plist": {
+    "display_name": "AgiCode",
+    "url_schemes": [
+      "agicode",
+      "ai.agicode.app"
+    ],
+    "permission_usage_keys": [
+      "NSCalendarsUsageDescription",
+      "NSCameraUsageDescription",
+      "NSContactsUsageDescription",
+      "NSLocationWhenInUseUsageDescription",
+      "NSMicrophoneUsageDescription",
+      "NSPhotoLibraryAddUsageDescription",
+      "NSPhotoLibraryUsageDescription"
+    ]
+  },
+  "spm": {
+    "dependencies": [
+      {
+        "package": "capacitor-ios",
+        "path": "Vendor/capacitor-ios",
+        "exists": true
+      },
+      {
+        "package": "AparajitaCapacitorSecureStorage",
+        "path": "Vendor/AparajitaCapacitorSecureStorage",
+        "exists": true
+      },
+      {
+        "package": "CapacitorApp",
+        "path": "Vendor/CapacitorApp",
+        "exists": true
+      },
+      {
+        "package": "CapacitorBarcodeScanner",
+        "path": "Vendor/CapacitorBarcodeScanner",
+        "exists": true
+      },
+      {
+        "package": "CapacitorBrowser",
+        "path": "Vendor/CapacitorBrowser",
+        "exists": true
+      },
+      {
+        "package": "CapacitorDevice",
+        "path": "Vendor/CapacitorDevice",
+        "exists": true
+      },
+      {
+        "package": "CapacitorFilesystem",
+        "path": "Vendor/CapacitorFilesystem",
+        "exists": true
+      },
+      {
+        "package": "CapacitorKeyboard",
+        "path": "Vendor/CapacitorKeyboard",
+        "exists": true
+      },
+      {
+        "package": "CapacitorPreferences",
+        "path": "Vendor/CapacitorPreferences",
+        "exists": true
+      },
+      {
+        "package": "CapacitorShare",
+        "path": "Vendor/CapacitorShare",
+        "exists": true
+      },
+      {
+        "package": "CapacitorStatusBar",
+        "path": "Vendor/CapacitorStatusBar",
+        "exists": true
+      }
+    ],
+    "all_local_packages_exist": true,
+    "product_checks": [
+      {
+        "product": "Capacitor",
+        "package": "capacitor-ios",
+        "declared": true
+      },
+      {
+        "product": "AparajitaCapacitorSecureStorage",
+        "package": "AparajitaCapacitorSecureStorage",
+        "declared": true
+      },
+      {
+        "product": "CapacitorApp",
+        "package": "CapacitorApp",
+        "declared": true
+      },
+      {
+        "product": "CapacitorBarcodeScanner",
+        "package": "CapacitorBarcodeScanner",
+        "declared": true
+      },
+      {
+        "product": "CapacitorBrowser",
+        "package": "CapacitorBrowser",
+        "declared": true
+      },
+      {
+        "product": "CapacitorDevice",
+        "package": "CapacitorDevice",
+        "declared": true
+      },
+      {
+        "product": "CapacitorFilesystem",
+        "package": "CapacitorFilesystem",
+        "declared": true
+      },
+      {
+        "product": "CapacitorKeyboard",
+        "package": "CapacitorKeyboard",
+        "declared": true
+      },
+      {
+        "product": "CapacitorPreferences",
+        "package": "CapacitorPreferences",
+        "declared": true
+      },
+      {
+        "product": "CapacitorShare",
+        "package": "CapacitorShare",
+        "declared": true
+      },
+      {
+        "product": "CapacitorStatusBar",
+        "package": "CapacitorStatusBar",
+        "declared": true
+      }
+    ],
+    "all_products_declared": true,
+    "remote_package_dependencies": [
+      "https://github.com/OutSystems/OSBarcodeLib-iOS.git",
+      "https://github.com/evgenyneu/keychain-swift.git",
+      "https://github.com/ionic-team/ion-ios-filesystem.git"
+    ]
+  },
+  "web_assets": {
+    "entry_exists": true,
+    "entry_matches_dist": true,
+    "entry_sha256": "1609f4ebfb0ee31fd5cbc1d2ea25221e2bb0147ddb93e19ca6e728a05788acdc",
+    "file_count": 320
+  },
+  "branding": {
+    "app_icon_1024": true,
+    "launch_images": 3
+  }
+}

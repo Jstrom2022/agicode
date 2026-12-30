@@ -1,0 +1,16 @@
+# Dependencies & build outputs
+node_modules/
+/dist/
+/artifacts/
+/toolchain/
+/macos/.derivedData/
+/macos/Vendor/
+
+# Temporary test & runtime files
+smoke/
+smoke2/
+smoke-*/
+*.log
+__pycache__/
+*.pyc
+.DS_Store

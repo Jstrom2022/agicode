@@ -1,0 +1,18 @@
+# Dependencies & toolchains
+toolchain/
+artifacts/
+app/node_modules/
+
+# Build & IDE caches
+app/ios/App/.derivedData/
+app/android/.gradle/
+app/android/.kotlin/
+app/android/build/
+app/android/app/build/
+app/android/local.properties
+
+# Temp & OS files
+*.log
+__pycache__/
+*.pyc
+.DS_Store
