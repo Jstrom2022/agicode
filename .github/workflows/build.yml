@@ -100,8 +100,8 @@ jobs:
             agicode-desktop/artifacts/AgiCode-1.0.0-darwin-x64.zip
           if-no-files-found: error
 
-  desktop-macos-native:
-    name: Desktop (macOS Native Swift App)
+  apple-builds:
+    name: Apple (macOS Native App & iOS IPA)
     runs-on: macos-latest
     steps:
       - name: Checkout repository
@@ -163,6 +163,45 @@ jobs:
           path: agicode-desktop/artifacts/AgiCode-1.0.0-macos-native.zip
           if-no-files-found: error
 
+      - name: Validate iOS project structure
+        run: python3 agicode-mobile/scripts/validate_ios_project.py
+
+      - name: Resolve SPM dependencies and build unsigned iOS Release app
+        working-directory: agicode-mobile/app/ios/App
+        run: |
+          set -euo pipefail
+          xcodebuild -resolvePackageDependencies -project App.xcodeproj -scheme App
+          xcodebuild \
+            -project App.xcodeproj \
+            -scheme App \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath .derivedData \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            build
+
+      - name: Package unsigned IPA
+        working-directory: agicode-mobile/app/ios/App
+        run: |
+          set -euo pipefail
+          APP_BUNDLE=".derivedData/Build/Products/Release-iphoneos/App.app"
+          test -d "$APP_BUNDLE"
+          OUT_DIR="${GITHUB_WORKSPACE}/agicode-mobile/artifacts"
+          mkdir -p build-ipa/Payload "$OUT_DIR"
+          cp -R "$APP_BUNDLE" build-ipa/Payload/App.app
+          (cd build-ipa && zip -qry "${OUT_DIR}/AgiCode-1.0.0-ios-unsigned.ipa" Payload)
+          ls -lh "${OUT_DIR}/AgiCode-1.0.0-ios-unsigned.ipa"
+
+      - name: Upload iOS unsigned IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: agicode-mobile-ios
+          path: agicode-mobile/artifacts/AgiCode-1.0.0-ios-unsigned.ipa
+          if-no-files-found: error
+
   mobile-android:
     name: Mobile (Android APK)
     runs-on: ubuntu-latest
@@ -220,60 +259,6 @@ jobs:
           path: agicode-mobile/artifacts/AgiCode-1.0.0-android-debug.apk
           if-no-files-found: error
 
-  mobile-ios:
-    name: Mobile (iOS Unsigned IPA)
-    runs-on: macos-latest
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Select latest available Xcode
-        run: |
-          LATEST_XCODE="$(ls -d /Applications/Xcode*.app 2>/dev/null | sort -V | tail -n 1 || true)"
-          if [ -n "$LATEST_XCODE" ]; then
-            sudo xcode-select -s "$LATEST_XCODE/Contents/Developer"
-          fi
-          xcodebuild -version
-
-      - name: Validate iOS project structure
-        run: python3 agicode-mobile/scripts/validate_ios_project.py
-
-      - name: Resolve SPM dependencies and build unsigned iOS Release app
-        working-directory: agicode-mobile/app/ios/App
-        run: |
-          set -euo pipefail
-          xcodebuild -resolvePackageDependencies -project App.xcodeproj -scheme App
-          xcodebuild \
-            -project App.xcodeproj \
-            -scheme App \
-            -configuration Release \
-            -sdk iphoneos \
-            -destination 'generic/platform=iOS' \
-            -derivedDataPath .derivedData \
-            CODE_SIGNING_ALLOWED=NO \
-            CODE_SIGNING_REQUIRED=NO \
-            CODE_SIGN_IDENTITY="" \
-            build
-
-      - name: Package unsigned IPA
-        working-directory: agicode-mobile/app/ios/App
-        run: |
-          set -euo pipefail
-          APP_BUNDLE=".derivedData/Build/Products/Release-iphoneos/App.app"
-          test -d "$APP_BUNDLE"
-          OUT_DIR="${GITHUB_WORKSPACE}/agicode-mobile/artifacts"
-          mkdir -p build-ipa/Payload "$OUT_DIR"
-          cp -R "$APP_BUNDLE" build-ipa/Payload/App.app
-          (cd build-ipa && zip -qry "${OUT_DIR}/AgiCode-1.0.0-ios-unsigned.ipa" Payload)
-          ls -lh "${OUT_DIR}/AgiCode-1.0.0-ios-unsigned.ipa"
-
-      - name: Upload iOS unsigned IPA artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: agicode-mobile-ios
-          path: agicode-mobile/artifacts/AgiCode-1.0.0-ios-unsigned.ipa
-          if-no-files-found: error
-
   relay:
     name: Relay Service (Test & Tarball)
     runs-on: ubuntu-latest
@@ -317,9 +302,8 @@ jobs:
     name: Publish GitHub Release
     needs:
       - desktop-electron
-      - desktop-macos-native
+      - apple-builds
       - mobile-android
-      - mobile-ios
       - relay
     if: >-
       startsWith(github.ref, 'refs/tags/v') ||
