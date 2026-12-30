@@ -328,17 +328,22 @@ jobs:
       - name: Create or update GitHub Release
         env:
           GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
         run: |
           set -euo pipefail
           if [[ "${{ github.ref }}" == refs/tags/* ]]; then
             TAG="${GITHUB_REF_NAME}"
+            TARGET_ARGS=(--verify-tag)
           else
             TAG="${{ inputs.release_tag }}"
+            TARGET_ARGS=(--target "${{ github.sha }}")
           fi
-          if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" dist-release/* --clobber
+          if gh release view "$TAG" --repo "${{ github.repository }}" >/dev/null 2>&1; then
+            gh release upload "$TAG" dist-release/* --repo "${{ github.repository }}" --clobber
           else
             gh release create "$TAG" dist-release/* \
+              --repo "${{ github.repository }}" \
+              "${TARGET_ARGS[@]}" \
               --title "AgiCode $TAG" \
               --generate-notes
           fi
