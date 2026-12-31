@@ -8,8 +8,8 @@ using System.Windows.Forms;
 [assembly: AssemblyDescription("AgiCode desktop launcher")]
 [assembly: AssemblyCompany("AGICODE, INC.")]
 [assembly: AssemblyProduct("AgiCode")]
-[assembly: AssemblyFileVersion("1.0.0.0")]
-[assembly: AssemblyVersion("1.0.0.0")]
+[assembly: AssemblyFileVersion("1.0.1.0")]
+[assembly: AssemblyVersion("1.0.1.0")]
 
 namespace AgiCodeLauncher
 {

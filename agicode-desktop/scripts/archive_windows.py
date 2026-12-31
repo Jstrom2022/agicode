@@ -11,9 +11,9 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "dist" / "AgiCode-win32-x64"
 ART = ROOT / "artifacts"
 ART.mkdir(exist_ok=True)
-OUT = ART / "AgiCode-1.0.0-win32-x64.zip"
-PREFIX = "AgiCode-1.0.0-win32-x64"
-README = """AgiCode 1.0.0 (Windows x64 application, no AgiCode account login)
+OUT = ART / "AgiCode-1.0.1-win32-x64.zip"
+PREFIX = "AgiCode-1.0.1-win32-x64"
+README = """AgiCode 1.0.1 (Windows x64 application, no AgiCode account login)
 
 Run AgiCode.exe from this directory. Keep all DLLs, PAK files, AgiCode-runtime.exe and
 the resources directory beside it. If a launcher issue occurs, try

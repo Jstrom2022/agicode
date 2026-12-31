@@ -1,0 +1,100 @@
+{
+  "purpose": "Rebrand AgiCode Bot mascot across agicode-desktop renderer assets to Ember Spark (coral orange + amber gold).",
+  "integrity": {
+    "verified_files": 653,
+    "updated": {
+      "assets/triage-view-hint-C4eBsY2d.js": {
+        "size": 8911233,
+        "sha256": "b9a12f1ef77161f790a894311c103741bd0ce37da132c719fd107b6c2b0670fa"
+      },
+      "assets/skylive-CH4AhZON.js": {
+        "size": 237299,
+        "sha256": "176c0a4012d3721a7e38816b3fd663e10a24ea153fe4c74e180fe00d7f52c57d"
+      },
+      "assets/quickVoice-DxERueUd.js": {
+        "size": 39998,
+        "sha256": "aa43cd821bd3e44632e75f6ee7ac6a0f16e1e33d3c42a1c4c6379fbdb871478e"
+      },
+      "assets/index-Cz6f8DRi.js": {
+        "size": 390501,
+        "sha256": "b09813b708dabb175200ff8e6c43d8811612bc576a9737412bc649a51d594157"
+      },
+      "assets/nav-history-keys-BscUUl4p.js": {
+        "size": 3468883,
+        "sha256": "1147dbbc30afeef9bfa36d1974766fd64db489fc11eaeb50fc49d090903a3419"
+      },
+      "assets/main-CszwLKPI.css": {
+        "size": 1328731,
+        "sha256": "fb428735aad92fb9e923c42e8cfff0bf71478b276af70864f250f6e8bf924650"
+      }
+    }
+  },
+  "patches": [
+    {
+      "file": "triage-view-hint-C4eBsY2d.js",
+      "id": "core-matrix-face-ember-spark",
+      "description": "Replace matrix-face core mascot SVG silhouette, highlight gloss, star path, and eye center Y.",
+      "status": "already-applied"
+    },
+    {
+      "file": "triage-view-hint-C4eBsY2d.js",
+      "id": "setup-face-overlay-warm-align",
+      "description": "Align joy/shades reaction overlay to Ember Spark eye level and harmonize paws/dots/spout colors.",
+      "status": "already-applied"
+    },
+    {
+      "file": "skylive-CH4AhZON.js",
+      "id": "skylive-talk-avatar-ember-spark",
+      "description": "Replace first SkyLive fallback Bot avatar SVG with Ember Spark.",
+      "status": "already-applied"
+    },
+    {
+      "file": "skylive-CH4AhZON.js",
+      "id": "skylive-card-avatar-ember-spark",
+      "description": "Replace second SkyLive fallback Bot avatar SVG with Ember Spark.",
+      "status": "already-applied"
+    },
+    {
+      "file": "quickVoice-DxERueUd.js",
+      "id": "quickvoice-icon-ember-spark",
+      "description": "Replace Quick Voice pill mascot SVG with Ember Spark.",
+      "status": "already-applied"
+    },
+    {
+      "file": "index-Cz6f8DRi.js",
+      "id": "cheer-mascot-ember-spark",
+      "description": "Replace lr-cheer celebrating mascot SVG with Ember Spark and aligned smile arcs.",
+      "status": "already-applied"
+    },
+    {
+      "file": "nav-history-keys-BscUUl4p.js",
+      "id": "wanzi-constants-ember-spark",
+      "description": "Replace wanzi loading runner path Vc and eye baseline Y constants.",
+      "status": "already-applied"
+    },
+    {
+      "file": "nav-history-keys-BscUUl4p.js",
+      "id": "wanzi-highlights-and-eyes-ember-spark",
+      "description": "Adjust wanzi specular highlights, initial eye rect Y, and smile arc paths to Ember Spark silhouette.",
+      "status": "already-applied"
+    },
+    {
+      "file": "main-CszwLKPI.css",
+      "id": "css-matrix-face-ember-palette",
+      "description": "Update --matrix-face-* light & dark theme CSS variables to Ember Spark warm coral-orange and amber gold.",
+      "status": "already-applied"
+    },
+    {
+      "file": "main-CszwLKPI.css",
+      "id": "css-entering-light-ember-palette",
+      "description": "Update light-theme --entering-cobalt* and --entering-accent variables for Ember Spark loading runner.",
+      "status": "already-applied"
+    },
+    {
+      "file": "main-CszwLKPI.css",
+      "id": "css-entering-dark-ember-palette",
+      "description": "Update dark-theme --entering-cobalt* and --entering-accent variables for Ember Spark loading runner.",
+      "status": "already-applied"
+    }
+  ]
+}

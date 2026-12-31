@@ -161,7 +161,7 @@ final class ServerProcessManager {
             let existingNodePath = env["NODE_PATH"]?.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
             env["NODE_PATH"] = existingNodePath.isEmpty ? nativeDir : "\(nativeDir):\(existingNodePath)"
         }
-        let appVersion = Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "1.0.0"
+        let appVersion = Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "1.0.1"
         env["AGICODE_PRINT_READY"] = "1"
         env["AGICODE_PARENT_PID"] = String(ProcessInfo.processInfo.processIdentifier)
         env["AGICODE_PARENT_STDIN"] = "pipe"

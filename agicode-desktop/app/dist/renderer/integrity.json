@@ -806,8 +806,8 @@
       "sha256": "8953bd6ecf0a231b5e9427c1d818775d722ae1f53882086f4268bdd2bcfc56cc"
     },
     "assets/index-Cz6f8DRi.js": {
-      "size": 390368,
-      "sha256": "d87bd260469c7fbd24c657e3b538983328892cf6cab06cdd4de5cded181b7e61"
+      "size": 390501,
+      "sha256": "b09813b708dabb175200ff8e6c43d8811612bc576a9737412bc649a51d594157"
     },
     "assets/index-D1MVSMCX.js": {
       "size": 872445,
@@ -1042,8 +1042,8 @@
       "sha256": "e2f2ec991300cbf592bf88aee03b0e09252d51ff653e879bfd8da1915b9233eb"
     },
     "assets/main-CszwLKPI.css": {
-      "size": 1328724,
-      "sha256": "8ed9a8eb424514dc41a077518f79a56a99c8a028443f78093ccf078d8865b7da"
+      "size": 1328731,
+      "sha256": "fb428735aad92fb9e923c42e8cfff0bf71478b276af70864f250f6e8bf924650"
     },
     "assets/main-DDkpD_xk.js": {
       "size": 51401,
@@ -1186,8 +1186,8 @@
       "sha256": "da5a098cd8ae32fd5fad67793f82cc1c9ecdb152a2320cb62800eaa579299bbd"
     },
     "assets/nav-history-keys-BscUUl4p.js": {
-      "size": 3468871,
-      "sha256": "7097f7fb59fd7c3acef207bbdb7f1bfa52a1afd95afef692c89dceaa391543f7"
+      "size": 3468883,
+      "sha256": "1147dbbc30afeef9bfa36d1974766fd64db489fc11eaeb50fc49d090903a3419"
     },
     "assets/network-add-words-ja-BmWTu6XI.js": {
       "size": 9014,
@@ -2142,8 +2142,8 @@
       "sha256": "f21b630568f4db877a4a5b782dace1cd71e8b3c254567dbcd9c1a5d0e312eb9a"
     },
     "assets/quickVoice-DxERueUd.js": {
-      "size": 39865,
-      "sha256": "c8528ec1eee744bf034541c91180b16180941352b1a8807585aac8386aa54892"
+      "size": 39998,
+      "sha256": "aa43cd821bd3e44632e75f6ee7ac6a0f16e1e33d3c42a1c4c6379fbdb871478e"
     },
     "assets/r-CdQndTaG.js": {
       "size": 3377,
@@ -2310,8 +2310,8 @@
       "sha256": "8697d41ec7f3f85f2cff6b2ef79489231765b6d8dd17ee2e3f218e688e2b1802"
     },
     "assets/skylive-CH4AhZON.js": {
-      "size": 237027,
-      "sha256": "7b38c4ae811ee5194c10c6889e7e9b9dfc5b7d1baf4faf33a05a5db1eff1d92f"
+      "size": 237299,
+      "sha256": "176c0a4012d3721a7e38816b3fd663e10a24ea153fe4c74e180fe00d7f52c57d"
     },
     "assets/skylive-CmyimPkB.css": {
       "size": 40310,
@@ -2462,8 +2462,8 @@
       "sha256": "89ddc3620a4703840eade19ba82f598eda9c2d47a6b1fd77a43b74565653cd37"
     },
     "assets/triage-view-hint-C4eBsY2d.js": {
-      "size": 8911073,
-      "sha256": "a18282b8b739ddf6d5a64182e6b90e10827c0061591223c674bd416172a587fd"
+      "size": 8911233,
+      "sha256": "b9a12f1ef77161f790a894311c103741bd0ce37da132c719fd107b6c2b0670fa"
     },
     "assets/tuanzi-ByXSpF9Z.webp": {
       "size": 2089384,

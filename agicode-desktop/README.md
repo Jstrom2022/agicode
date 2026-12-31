@@ -1,4 +1,4 @@
-# AgiCode Desktop (V1.0.0)
+# AgiCode Desktop (V1.0.1)
 
 AgiCode 桌面端工程（支持原生 macOS AppKit/WKWebView 容器与 Electron Windows/macOS 打包），已移除 AgiCode 平台登录门禁，默认纯本地运行并保留局域网直连配对能力。
 

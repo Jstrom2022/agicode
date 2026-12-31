@@ -1,4 +1,4 @@
-# AgiCode Mobile (V1.0.0)
+# AgiCode Mobile (V1.0.1)
 
 AgiCode 移动端跨平台工程（Capacitor 9.2.1，支持 Android 与 iOS），已移除 AgiCode 平台登录墙与云端账号门禁，可直接通过局域网配对码 / 二维码连接桌面端本地服务。
 
@@ -17,7 +17,7 @@ AgiCode 移动端跨平台工程（Capacitor 9.2.1，支持 Android 与 iOS）�
 ## 应用信息与技术栈
 
 - **应用名称 / 包名**：`AgiCode` / `ai.agicode.app`
-- **版本**：`1.0.0`（`versionCode` / `CURRENT_PROJECT_VERSION`: `1000000`）
+- **版本**：`1.0.1`（`versionCode` / `CURRENT_PROJECT_VERSION`: `1000001`）
 - **URL Scheme**：`agicode://`、`ai.agicode.app://`
 - **跨平台框架**：Capacitor `9.2.1`
 - **官方 Capacitor 插件（10 个）**：`SecureStorage`、`App`、`BarcodeScanner`、`Browser`、`Device`、`Filesystem`、`Keyboard`、`Preferences`、`Share`、`StatusBar`

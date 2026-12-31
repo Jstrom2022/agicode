@@ -108,7 +108,7 @@ def main() -> int:
     env.update(
         AGICODE_HOME=str(HOME),
         AGICODE_LOCAL_TOKEN=TOKEN,
-        AGICODE_APP_VERSION="1.0.0",
+        AGICODE_APP_VERSION="1.0.1",
         AGICODE_WORKDIR=str(WORK),
     )
     report = {"serverEntry": str(server_entry), "freshHome": run_probe("fresh", env, server_entry)}

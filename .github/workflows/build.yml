@@ -13,7 +13,7 @@ on:
       release_tag:
         description: "Release tag name (used when create_release is true)"
         type: string
-        default: "v1.0.0"
+        default: "v1.0.1"
 
 concurrency:
   group: agicode-build-${{ github.ref }}
@@ -88,7 +88,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: agicode-desktop-win32-x64
-          path: agicode-desktop/artifacts/AgiCode-1.0.0-win32-x64.zip
+          path: agicode-desktop/artifacts/AgiCode-1.0.1-win32-x64.zip
           if-no-files-found: error
 
       - name: Upload macOS Electron artifacts
@@ -96,8 +96,8 @@ jobs:
         with:
           name: agicode-desktop-darwin-electron
           path: |
-            agicode-desktop/artifacts/AgiCode-1.0.0-darwin-arm64.zip
-            agicode-desktop/artifacts/AgiCode-1.0.0-darwin-x64.zip
+            agicode-desktop/artifacts/AgiCode-1.0.1-darwin-arm64.zip
+            agicode-desktop/artifacts/AgiCode-1.0.1-darwin-x64.zip
           if-no-files-found: error
 
   apple-builds:
@@ -154,7 +154,7 @@ jobs:
           EOF
           chmod +x "$STAGE/macos-sign-and-run.sh"
 
-          OUT="agicode-desktop/artifacts/AgiCode-1.0.0-macos-native.zip"
+          OUT="agicode-desktop/artifacts/AgiCode-1.0.1-macos-native.zip"
           ditto -c -k --sequesterRsrc "$STAGE" "$OUT"
           ls -lh "$OUT"
 
@@ -162,7 +162,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: agicode-desktop-macos-native
-          path: agicode-desktop/artifacts/AgiCode-1.0.0-macos-native.zip
+          path: agicode-desktop/artifacts/AgiCode-1.0.1-macos-native.zip
           if-no-files-found: error
 
       - name: Validate iOS project structure
@@ -194,14 +194,14 @@ jobs:
           OUT_DIR="${GITHUB_WORKSPACE}/agicode-mobile/artifacts"
           mkdir -p build-ipa/Payload "$OUT_DIR"
           cp -R "$APP_BUNDLE" build-ipa/Payload/App.app
-          (cd build-ipa && zip -qry "${OUT_DIR}/AgiCode-1.0.0-ios-unsigned.ipa" Payload)
-          ls -lh "${OUT_DIR}/AgiCode-1.0.0-ios-unsigned.ipa"
+          (cd build-ipa && zip -qry "${OUT_DIR}/AgiCode-1.0.1-ios-unsigned.ipa" Payload)
+          ls -lh "${OUT_DIR}/AgiCode-1.0.1-ios-unsigned.ipa"
 
       - name: Upload iOS unsigned IPA artifact
         uses: actions/upload-artifact@v4
         with:
           name: agicode-mobile-ios
-          path: agicode-mobile/artifacts/AgiCode-1.0.0-ios-unsigned.ipa
+          path: agicode-mobile/artifacts/AgiCode-1.0.1-ios-unsigned.ipa
           if-no-files-found: error
 
   mobile-android:
@@ -251,14 +251,14 @@ jobs:
           chmod +x gradlew
           ./gradlew assembleDebug --no-daemon --stacktrace
           mkdir -p ../../artifacts
-          cp app/build/outputs/apk/debug/app-debug.apk ../../artifacts/AgiCode-1.0.0-android-debug.apk
-          ls -lh ../../artifacts/AgiCode-1.0.0-android-debug.apk
+          cp app/build/outputs/apk/debug/app-debug.apk ../../artifacts/AgiCode-1.0.1-android-debug.apk
+          ls -lh ../../artifacts/AgiCode-1.0.1-android-debug.apk
 
       - name: Upload Android APK artifact
         uses: actions/upload-artifact@v4
         with:
           name: agicode-mobile-android
-          path: agicode-mobile/artifacts/AgiCode-1.0.0-android-debug.apk
+          path: agicode-mobile/artifacts/AgiCode-1.0.1-android-debug.apk
           if-no-files-found: error
 
   relay:
@@ -289,15 +289,15 @@ jobs:
             --exclude='agicode-relay/node_modules' \
             --exclude='agicode-relay/.env' \
             --exclude='agicode-relay/*.log' \
-            -czf release-relay/agicode-relay-1.0.0.tar.gz \
+            -czf release-relay/agicode-relay-1.0.1.tar.gz \
             agicode-relay
-          ls -lh release-relay/agicode-relay-1.0.0.tar.gz
+          ls -lh release-relay/agicode-relay-1.0.1.tar.gz
 
       - name: Upload relay artifact
         uses: actions/upload-artifact@v4
         with:
           name: agicode-relay
-          path: release-relay/agicode-relay-1.0.0.tar.gz
+          path: release-relay/agicode-relay-1.0.1.tar.gz
           if-no-files-found: error
 
   release:

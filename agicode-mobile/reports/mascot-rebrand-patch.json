@@ -1,0 +1,85 @@
+{
+  "purpose": "Rebrand AgiCode Bot mascot across agicode-mobile bundles (dist, iOS, Android) to Ember Spark.",
+  "synced_targets": {
+    "index-BEhxys8r.js": [
+      "app/ios/App/App/public/assets/index-BEhxys8r.js",
+      "app/android/app/src/main/assets/public/assets/index-BEhxys8r.js"
+    ],
+    "index-CYSJzkGX.css": [
+      "app/ios/App/App/public/assets/index-CYSJzkGX.css",
+      "app/android/app/src/main/assets/public/assets/index-CYSJzkGX.css"
+    ],
+    "index-CYSJzkGX.flat.css": [
+      "app/ios/App/App/public/assets/index-CYSJzkGX.flat.css",
+      "app/android/app/src/main/assets/public/assets/index-CYSJzkGX.flat.css"
+    ]
+  },
+  "patches": [
+    {
+      "file": "index-BEhxys8r.js",
+      "id": "mobile-core-matrix-face-ember-spark",
+      "description": "Replace mobile matrix-face core mascot SVG silhouette, highlight gloss, star path, and eye center Y.",
+      "status": "already-applied"
+    },
+    {
+      "file": "index-BEhxys8r.js",
+      "id": "mobile-setup-face-overlay-warm-align",
+      "description": "Align mobile setup-face reaction overlay to Ember Spark eye level and warm palette.",
+      "status": "already-applied"
+    },
+    {
+      "file": "index-BEhxys8r.js",
+      "id": "mobile-cheer-mascot-ember-spark",
+      "description": "Replace mobile lr-cheer mascot SVG with Ember Spark and aligned smile arcs.",
+      "status": "already-applied"
+    },
+    {
+      "file": "index-BEhxys8r.js",
+      "id": "mobile-wanzi-constants-ember-spark",
+      "description": "Replace mobile wanzi loading runner path P9 and eye baseline Y constants.",
+      "status": "already-applied"
+    },
+    {
+      "file": "index-BEhxys8r.js",
+      "id": "mobile-wanzi-highlights-and-eyes-ember-spark",
+      "description": "Adjust mobile wanzi specular highlights, initial eye rect Y, and smile arc paths.",
+      "status": "already-applied"
+    },
+    {
+      "file": "index-CYSJzkGX.css",
+      "id": "mobile-css-matrix-face-ember-palette",
+      "description": "Update mobile CSS --matrix-face-* light & dark theme variables to Ember Spark palette.",
+      "status": "already-applied"
+    },
+    {
+      "file": "index-CYSJzkGX.css",
+      "id": "mobile-css-entering-light-ember-palette",
+      "description": "Update mobile CSS light-theme --entering-cobalt* and --entering-accent variables.",
+      "status": "already-applied"
+    },
+    {
+      "file": "index-CYSJzkGX.css",
+      "id": "mobile-css-entering-dark-ember-palette",
+      "description": "Update mobile CSS dark-theme --entering-cobalt* and --entering-accent variables.",
+      "status": "already-applied"
+    },
+    {
+      "file": "index-CYSJzkGX.flat.css",
+      "id": "mobile-flat-css-matrix-face-ember-palette",
+      "description": "Update mobile flat CSS --matrix-face-* light & dark theme variables to Ember Spark palette.",
+      "status": "already-applied"
+    },
+    {
+      "file": "index-CYSJzkGX.flat.css",
+      "id": "mobile-flat-css-entering-light-ember-palette",
+      "description": "Update mobile flat CSS light-theme --entering-cobalt* and --entering-accent variables.",
+      "status": "already-applied"
+    },
+    {
+      "file": "index-CYSJzkGX.flat.css",
+      "id": "mobile-flat-css-entering-dark-ember-palette",
+      "description": "Update mobile flat CSS dark-theme --entering-cobalt* and --entering-accent variables.",
+      "status": "already-applied"
+    }
+  ]
+}

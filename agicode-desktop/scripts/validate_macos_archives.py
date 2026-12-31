@@ -25,7 +25,7 @@ def main() -> int:
     report = {"appAsarSha256": asar_hash, "platformBuildPerformed": False, "archives": {}}
     ok_all = True
     for arch, expected_cpu in (("x64", 0x01000007), ("arm64", 0x0100000C)):
-        p = ART / f"AgiCode-1.0.0-darwin-{arch}.zip"
+        p = ART / f"AgiCode-1.0.1-darwin-{arch}.zip"
         with zipfile.ZipFile(p) as z:
             bad = z.testzip()
             infos = z.infolist()
@@ -92,7 +92,7 @@ def main() -> int:
                 and result["outerCodeSignatureEntries"] == 0
                 and result["helperScriptExecutable"]
                 and result["infoPlist"]["CFBundleDisplayName"] == "AgiCode"
-                and result["infoPlist"]["CFBundleShortVersionString"] == "1.0.0"
+                and result["infoPlist"]["CFBundleShortVersionString"] == "1.0.1"
                 and not result["infoPlist"]["hasStaleElectronAsarIntegrity"]
             )
             result["structureValid"] = ok

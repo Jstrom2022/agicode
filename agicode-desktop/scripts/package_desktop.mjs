@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Rebuild AgiCode 1.0.0 desktop applications from the app payload.
+ * Rebuild AgiCode 1.0.1 desktop applications from the app payload.
  *
  * Usage: node scripts/package_desktop.mjs <win32|darwin> <x64|arm64|...>
  */
@@ -30,8 +30,8 @@ const common = {
   overwrite: true,
   asar: true,
   prune: false,
-  appVersion: "1.0.0",
-  buildVersion: "1000000",
+  appVersion: "1.0.1",
+  buildVersion: "1000001",
   appCopyright: "Copyright (C) 2026 AGICODE, INC.",
   arch: archs,
   quiet: false,
@@ -81,8 +81,8 @@ function addLooseResources(resources, platformName, arch) {
   // Record provenance inside the app resources without changing upstream payload files.
   const metadata = {
     product: "AgiCode",
-    version: "1.0.0",
-    build: "1000000",
+    version: "1.0.1",
+    build: "1000001",
     electron: "45.4.1",
     platform: platformName,
     arch,
@@ -113,8 +113,8 @@ if (platform === "win32") {
   const rcArgs = [
     path.join(outDir, "AgiCode.exe"),
     "--set-icon", path.join(ROOT, "assets", "icon.ico"),
-    "--set-file-version", "1.0.0.0",
-    "--set-product-version", "1.0.0.0",
+    "--set-file-version", "1.0.1.0",
+    "--set-product-version", "1.0.1.0",
     "--set-version-string", "CompanyName", "AGICODE, INC.",
     "--set-version-string", "FileDescription", "AgiCode",
     "--set-version-string", "ProductName", "AgiCode",

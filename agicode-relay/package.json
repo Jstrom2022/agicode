@@ -1,6 +1,6 @@
 {
   "name": "agicode-relay",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Lightweight self-hosted WebSocket rendezvous and E2E relay broker for AgiCode Desktop & Mobile.",
   "type": "module",
   "private": true,

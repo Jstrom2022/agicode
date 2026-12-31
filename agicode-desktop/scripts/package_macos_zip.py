@@ -43,7 +43,7 @@ def zinfo(name: str, mode: int, dt: tuple[int, ...]) -> zipfile.ZipInfo:
 
 def build(arch: str) -> Path:
     src = ZIPS / f"electron-v45.4.1-darwin-{arch}.zip"
-    out = ART / f"AgiCode-1.0.0-darwin-{arch}.zip"
+    out = ART / f"AgiCode-1.0.1-darwin-{arch}.zip"
     if not APP_ASAR.exists():
         raise FileNotFoundError("run Windows packaging first to produce app.asar")
     dt = (2026, 12, 28, 0, 0, 0)
@@ -58,8 +58,8 @@ def build(arch: str) -> Path:
                 "CFBundleDisplayName": "AgiCode",
                 "CFBundleName": "AgiCode",
                 "CFBundleIdentifier": "ai.agicode.desktop",
-                "CFBundleShortVersionString": "1.0.0",
-                "CFBundleVersion": "1000000",
+                "CFBundleShortVersionString": "1.0.1",
+                "CFBundleVersion": "1000001",
                 "LSApplicationCategoryType": "public.app-category.productivity",
                 "NSHumanReadableCopyright": "Copyright © 2026 AGICODE, INC.",
                 "CFBundleURLTypes": [
@@ -113,8 +113,8 @@ def build(arch: str) -> Path:
 
         metadata = {
             "product": "AgiCode",
-            "version": "1.0.0",
-            "build": "1000000",
+            "version": "1.0.1",
+            "build": "1000001",
             "electron": "45.4.1",
             "platform": "darwin",
             "arch": arch,

@@ -45,8 +45,8 @@ cat > "${APP_RES_DST}/agicode-xcode-build.json" <<EOF
 {
   "product": "AgiCode",
   "shell": "native-macos-wkwebview",
-  "version": "${MARKETING_VERSION:-1.0.0}",
-  "build": "${CURRENT_PROJECT_VERSION:-1000000}",
+  "version": "${MARKETING_VERSION:-1.0.1}",
+  "build": "${CURRENT_PROJECT_VERSION:-1000001}",
   "configuration": "${CONFIGURATION:-Debug}"
 }
 EOF

@@ -244,8 +244,8 @@ final class LocalStaticServer {
         let mtimeMs = Int64(((values.contentModificationDate?.timeIntervalSince1970) ?? 0) * 1000)
         let etag = "W/\"\(fileSize)-\(mtimeMs)\""
         let ext = fileURL.pathExtension.lowercased()
-        let isImmutableAsset = relative.hasPrefix("assets/") && ext != "html" && ext != "htm"
-        let cacheControl = isImmutableAsset ? "public, max-age=31536000, immutable" : "no-cache"
+        // 本地回环资源统一使用 no-cache + ETag（size + mtime）：未变更时 304 秒返，升级或补丁后立即生效
+        let cacheControl = "no-cache"
         let connHeader = keepAlive ? "keep-alive" : "close"
 
         let finish: (NWError?) -> Void = { [weak self] err in

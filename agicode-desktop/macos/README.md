@@ -1,6 +1,6 @@
 # AgiCode macOS — 原生 Swift / Xcode 工程说明
 
-本目录包含 `agicode-desktop` 的独立 macOS 原生 Xcode 工程 `AgiCode.xcodeproj`（版本 `V1.0.0`，Bundle ID `ai.agicode.desktop`，最低部署目标 macOS 13.0）。
+本目录包含 `agicode-desktop` 的独立 macOS 原生 Xcode 工程 `AgiCode.xcodeproj`（版本 `V1.0.1`，Bundle ID `ai.agicode.desktop`，最低部署目标 macOS 13.0）。
 
 ## 架构概览
 

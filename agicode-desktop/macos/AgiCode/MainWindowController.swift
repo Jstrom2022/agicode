@@ -97,7 +97,7 @@ final class MainWindowController: NSWindowController, NSWindowDelegate, WKNaviga
         window.delegate = self
 
         setupWebView(in: window)
-        loadInitialPage()
+        loadInitialPageRefreshingCacheIfBundleChanged()
     }
 
     required init?(coder: NSCoder) {
@@ -109,7 +109,7 @@ final class MainWindowController: NSWindowController, NSWindowDelegate, WKNaviga
         bridge = NativeBridge(windowController: self, serverManager: serverManager)
         userContentController.addScriptMessageHandler(bridge, contentWorld: .page, name: "agicode")
 
-        let appVersion = Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "1.0.0"
+        let appVersion = Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "1.0.1"
         let scriptSource = NativeBridgeScript.makeScript(
             appName: "AgiCode",
             appVersion: appVersion,
@@ -154,6 +154,33 @@ final class MainWindowController: NSWindowController, NSWindowDelegate, WKNaviga
 
     func handleServerStatusChange(_ info: ServerInfo) {
         dispatchEvent("serverStatus", payload: info.toDictionary())
+    }
+
+    private func loadInitialPageRefreshingCacheIfBundleChanged() {
+        let stampKey = "AgiCodeRendererCacheStamp"
+        let currentStamp = currentRendererBundleStamp()
+        let previousStamp = UserDefaults.standard.string(forKey: stampKey)
+        guard let currentStamp, currentStamp != previousStamp else {
+            loadInitialPage()
+            return
+        }
+        // 仅清理 HTTP 磁盘/内存缓存，保留 localStorage / IndexedDB / Cookies 等全部用户数据
+        let cacheTypes: Set<String> = [WKWebsiteDataTypeDiskCache, WKWebsiteDataTypeMemoryCache]
+        WKWebsiteDataStore.default().removeData(ofTypes: cacheTypes, modifiedSince: .distantPast) { [weak self] in
+            UserDefaults.standard.set(currentStamp, forKey: stampKey)
+            self?.loadInitialPage(ignoringCache: true)
+        }
+    }
+
+    private func currentRendererBundleStamp() -> String? {
+        guard let integrityURL = Bundle.main.resourceURL?
+            .appendingPathComponent("renderer/integrity.json"),
+            let values = try? integrityURL.resourceValues(forKeys: [.fileSizeKey, .contentModificationDateKey]),
+            let size = values.fileSize else {
+            return nil
+        }
+        let mtimeMs = Int64(((values.contentModificationDate?.timeIntervalSince1970) ?? 0) * 1000)
+        return "\(size)-\(mtimeMs)"
     }
 
     private func loadInitialPage(ignoringCache: Bool = false) {

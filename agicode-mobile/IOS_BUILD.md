@@ -1,4 +1,4 @@
-# AgiCode V1.0.0 — iOS / Xcode 构建说明
+# AgiCode V1.0.1 — iOS / Xcode 构建说明
 
 本目录中的 iOS 工程基于 Capacitor 9.2.1 官方模板，已同步完整移动 Web 前端（320 个文件），并补齐了面向 iOS 原生体验的 4 个 Swift 插件与共享 Scheme。
 工程使用 **Swift Package Manager**，不依赖 CocoaPods；`App/CapApp-SPM/Vendor/` 已自带 Capacitor 9.2.1 与 10 个官方插件的 Swift 包，无需额外执行 `npx cap sync ios`。
